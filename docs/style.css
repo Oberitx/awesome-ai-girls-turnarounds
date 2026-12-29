@@ -64,7 +64,7 @@ body:has(dialog[open]){overflow:hidden}::backdrop{background:#15132aba}
 }
 @media(max-width:640px){
  .cards{grid-template-columns:minmax(0,1fr);gap:14px}.cardbody{padding:12px 14px}.notes{padding:16px}
- .filters{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) auto auto;font-size:12px;gap:7px}
+ .filters{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) auto;font-size:12px;gap:7px}
  .filters select{padding:7px 2px;max-width:100%}.only{gap:3px}.only input{width:14px;height:14px}.stats span{font-size:12px}
  .switch button{padding:0 6px}.extras{gap:10px}.meta{gap:7px}.title{font-size:16px}
 }

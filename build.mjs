@@ -26,25 +26,23 @@ for(const r of files){
   assert(Number.isInteger(r.cat)&&groups[r.cat]&&Number.isInteger(r.w)&&r.w>0&&Number.isInteger(r.h)&&r.h>0)
   assert(r.title && r.credit && r.links.length>0)
   for(const [name,url] of r.links){assert(name);web(url)}
-  if(r.policy){
-    web(r.policy)
-    const name=r.id+'.jpg'
-    previews.add(name)
-    const bytes=fs.readFileSync('docs/previews/'+name)
-    assert.equal(bytes.readUInt16BE(0),0xffd8)
-    assert(bytes.length<350000)
-  }
+  if(r.policy)web(r.policy)
+  const name=r.id+'.jpg'
+  previews.add(name)
+  const bytes=fs.readFileSync('docs/previews/'+name)
+  assert.equal(bytes.readUInt16BE(0),0xffd8)
+  assert(bytes.length<350000)
 }
 assert.deepEqual(new Set(fs.readdirSync('docs/previews')),previews)
 assert(!/file:|[a-z]:[\\/]Users|data:image|<script|https?:\/\/localhost/i.test(raw))
 const md=s=>s.replaceAll('|','&#124;').replaceAll('<','&lt;').replaceAll('>','&gt;')
 const refs=r=>r.links.map(([name,url])=>'['+md(name)+']('+url+')').join(' · ')
-const notice='公开预览均为等比缩小、合成白底并转码的 JPEG，保留原画幅，沿用 [CC BY-NC-SA 4.0]('+cc+')。使用前请核对[署名和许可说明](NOTICE.md)。'
+const notice='缩略图均为等比缩小、合成白底并转码的低分辨率 JPEG，仅作角色查找与出处导航；原尺寸图片请点击对应出处查看。已附许可说明的作品沿用对应上游许可（如 [CC BY-NC-SA 4.0]('+cc+')），其余作品权利与使用条件以原帖为准。详见[署名与说明](NOTICE.md)。'
 function render(gallery){
-  let out=gallery?'# 看图索引\n\n'+previews.size+' 张公开预览。另有 '+(files.length-previews.size)+' 张只列在[出处导航](SOURCES.md)。':'# 出处导航\n\n'+files.length+' 条资料，包含三视图、综合设定及六视图。也可以打开[看图索引](GALLERY.md)。'
+  let out=gallery?'# 看图索引\n\n全部 '+previews.size+' 条资料均附低分辨率缩略图预览。按表格查阅出处见[出处导航](SOURCES.md)。':'# 出处导航\n\n'+files.length+' 条资料，包含三视图、综合设定及六视图。也可以打开[看图索引](GALLERY.md)。'
   out+='\n\n'+notice+'\n\n署名栏可能列出收录方。多图原帖可按作品名定位。\n'
   for(const [i,g] of groups.entries()){
-    const rows=files.filter(r=>r.cat===i&&(!gallery||r.policy))
+    const rows=files.filter(r=>r.cat===i)
     if(!rows.length)continue
     out+='\n## '+g+' · '+rows.length+'\n\n'
     out+=gallery?'| 预览 | 作品与出处 |\n|---|---|\n':'| 编号 | 作品 | 画布 | 署名或收录方 | 来源 | 使用条件 |\n|---|---|---|---|---|---|\n'
@@ -60,7 +58,7 @@ function render(gallery){
 write('GALLERY.md',render(true))
 write('SOURCES.md',render(false))
 if(!process.argv.includes('--check')){
-  for(const r of files)if(r.policy)r.thumb='data:image/jpeg;base64,'+fs.readFileSync('docs/previews/'+r.id+'.jpg','base64')
+  for(const r of files)r.thumb='data:image/jpeg;base64,'+fs.readFileSync('docs/previews/'+r.id+'.jpg','base64')
   const page=read('index.html')
     .replace('<link rel="stylesheet" href="style.css">',()=>'<style>'+read('style.css')+'</style>')
     .replace('<script src="catalog.js"></script>',()=>'<script>const catalog = '+JSON.stringify(data).replaceAll('<','\\u003c')+';</script>')

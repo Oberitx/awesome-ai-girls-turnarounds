@@ -2,7 +2,7 @@
 
 221 条资料，包含三视图、综合设定及六视图。也可以打开[看图索引](GALLERY.md)。
 
-公开预览均为等比缩小、合成白底并转码的 JPEG，保留原画幅，沿用 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。使用前请核对[署名和许可说明](NOTICE.md)。
+缩略图均为等比缩小、合成白底并转码的低分辨率 JPEG，仅作角色查找与出处导航；原尺寸图片请点击对应出处查看。已附许可说明的作品沿用对应上游许可（如 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)），其余作品权利与使用条件以原帖为准。详见[署名与说明](NOTICE.md)。
 
 署名栏可能列出收录方。多图原帖可按作品名定位。
 
@@ -229,29 +229,29 @@
 
 | 编号 | 作品 | 画布 | 署名或收录方 | 来源 | 使用条件 |
 |---|---|---|---|---|---|
-| Y-02 | DeepSeek 小肥鱼 大头大眼 | 2138 × 736 | 阿亮今年必发财 | [哔哩哔哩](https://www.bilibili.com/opus/1268273034756620305) | 见出处 |
-| Y-03 | DeepSeek 小肥鱼 圆鼓鼓 | 1672 × 941 | 阿亮今年必发财 | [哔哩哔哩](https://www.bilibili.com/opus/1268273034756620305) | 见出处 |
-| Y-04 | DeepSeek 小肥鱼 气球造型 | 1672 × 941 | 阿亮今年必发财 | [哔哩哔哩](https://www.bilibili.com/opus/1268273034756620305) | 见出处 |
-| Y-05 | DeepSeek 小肥鱼 波波头 | 2120 × 742 | 阿亮今年必发财 | [哔哩哔哩](https://www.bilibili.com/opus/1268273034756620305) | 见出处 |
-| Y-06 | DeepSeek 小肥鱼 高双马尾 | 2120 × 742 | 阿亮今年必发财 | [哔哩哔哩](https://www.bilibili.com/opus/1268273034756620305) | 见出处 |
-| Y-07 | DeepSeek 小肥鱼 低双马尾 | 2120 × 742 | 阿亮今年必发财 | [哔哩哔哩](https://www.bilibili.com/opus/1268273034756620305) | 见出处 |
-| Y-08 | DeepSeek 小肥鱼 单侧低马尾 | 1448 × 1086 | 阿亮今年必发财 | [哔哩哔哩](https://www.bilibili.com/opus/1268273034756620305) | 见出处 |
-| Y-09 | DeepSeek 小肥鱼 高双团子头 | 2119 × 742 | 阿亮今年必发财 | [哔哩哔哩](https://www.bilibili.com/opus/1268273034756620305) | 见出处 |
-| Y-10 | DeepSeek 小肥鱼 低双丸子头 | 2119 × 742 | 阿亮今年必发财 | [哔哩哔哩](https://www.bilibili.com/opus/1268273034756620305) | 见出处 |
-| Y-11 | DeepSeek 小肥鱼 双麻花辫 | 2120 × 742 | 阿亮今年必发财 | [哔哩哔哩](https://www.bilibili.com/opus/1268273034756620305) | 见出处 |
-| Y-12 | DeepSeek 小肥鱼 单侧长麻花辫 | 2119 × 742 | 阿亮今年必发财 | [哔哩哔哩](https://www.bilibili.com/opus/1268273034756620305) | 见出处 |
-| Y-13 | DeepSeek 小肥鱼 半扎公主头 | 2119 × 742 | 阿亮今年必发财 | [哔哩哔哩](https://www.bilibili.com/opus/1268273034756620305) | 见出处 |
-| Y-14 | DeepSeek 小肥鱼 高单马尾 | 2119 × 742 | 阿亮今年必发财 | [哔哩哔哩](https://www.bilibili.com/opus/1268273034756620305) | 见出处 |
-| Y-15 | DeepSeek 小肥鱼 侧后盘发 | 2119 × 742 | 阿亮今年必发财 | [哔哩哔哩](https://www.bilibili.com/opus/1268273034756620305) | 见出处 |
-| Y-16 | DeepSeek 小肥鱼 半扎小丸子 | 2120 × 742 | 阿亮今年必发财 | [哔哩哔哩](https://www.bilibili.com/opus/1268273034756620305) | 见出处 |
-| Y-17 | DeepSeek 小肥鱼 侧分刘海 | 1672 × 941 | 阿亮今年必发财 | [哔哩哔哩](https://www.bilibili.com/opus/1268273034756620305) | 见出处 |
-| Y-18 | DeepSeek 小肥鱼 假小子短发 | 1672 × 941 | 阿亮今年必发财 | [哔哩哔哩](https://www.bilibili.com/opus/1268273034756620305) | 见出处 |
-| Y-19 | DeepSeek 小肥鱼 深海小狼尾 | 2119 × 742 | 阿亮今年必发财 | [哔哩哔哩](https://www.bilibili.com/opus/1268273034756620305) | 见出处 |
-| Y-20 | DeepSeek 小肥鱼 八字刘海 | 2119 × 742 | 阿亮今年必发财 | [哔哩哔哩](https://www.bilibili.com/opus/1268273034756620305) | 见出处 |
-| Y-21 | DeepSeek 小肥鱼 蓬松水母头 | 2137 × 736 | 阿亮今年必发财 | [哔哩哔哩](https://www.bilibili.com/opus/1268273034756620305) | 见出处 |
-| Y-22 | DeepSeek 小肥鱼 蓝莓泡泡辫 | 2138 × 736 | 阿亮今年必发财 | [哔哩哔哩](https://www.bilibili.com/opus/1268273034756620305) | 见出处 |
-| Y-23 | DeepSeek 小肥鱼 不对称短发 | 2138 × 736 | 阿亮今年必发财 | [哔哩哔哩](https://www.bilibili.com/opus/1268273034756620305) | 见出处 |
-| Y-24 | DeepSeek 小肥鱼 大小姐螺旋卷 | 2138 × 736 | 阿亮今年必发财 | [哔哩哔哩](https://www.bilibili.com/opus/1268273034756620305) | 见出处 |
+| Y-02 | DeepSeek 小肥鱼 大头大眼 | 2138 × 736 | 阿亮今年必发财 | [哔哩哔哩](https://www.bilibili.com/opus/1268273034756620305) | [许可说明](https://www.bilibili.com/opus/1268273034756620305) |
+| Y-03 | DeepSeek 小肥鱼 圆鼓鼓 | 1672 × 941 | 阿亮今年必发财 | [哔哩哔哩](https://www.bilibili.com/opus/1268273034756620305) | [许可说明](https://www.bilibili.com/opus/1268273034756620305) |
+| Y-04 | DeepSeek 小肥鱼 气球造型 | 1672 × 941 | 阿亮今年必发财 | [哔哩哔哩](https://www.bilibili.com/opus/1268273034756620305) | [许可说明](https://www.bilibili.com/opus/1268273034756620305) |
+| Y-05 | DeepSeek 小肥鱼 波波头 | 2120 × 742 | 阿亮今年必发财 | [哔哩哔哩](https://www.bilibili.com/opus/1268273034756620305) | [许可说明](https://www.bilibili.com/opus/1268273034756620305) |
+| Y-06 | DeepSeek 小肥鱼 高双马尾 | 2120 × 742 | 阿亮今年必发财 | [哔哩哔哩](https://www.bilibili.com/opus/1268273034756620305) | [许可说明](https://www.bilibili.com/opus/1268273034756620305) |
+| Y-07 | DeepSeek 小肥鱼 低双马尾 | 2120 × 742 | 阿亮今年必发财 | [哔哩哔哩](https://www.bilibili.com/opus/1268273034756620305) | [许可说明](https://www.bilibili.com/opus/1268273034756620305) |
+| Y-08 | DeepSeek 小肥鱼 单侧低马尾 | 1448 × 1086 | 阿亮今年必发财 | [哔哩哔哩](https://www.bilibili.com/opus/1268273034756620305) | [许可说明](https://www.bilibili.com/opus/1268273034756620305) |
+| Y-09 | DeepSeek 小肥鱼 高双团子头 | 2119 × 742 | 阿亮今年必发财 | [哔哩哔哩](https://www.bilibili.com/opus/1268273034756620305) | [许可说明](https://www.bilibili.com/opus/1268273034756620305) |
+| Y-10 | DeepSeek 小肥鱼 低双丸子头 | 2119 × 742 | 阿亮今年必发财 | [哔哩哔哩](https://www.bilibili.com/opus/1268273034756620305) | [许可说明](https://www.bilibili.com/opus/1268273034756620305) |
+| Y-11 | DeepSeek 小肥鱼 双麻花辫 | 2120 × 742 | 阿亮今年必发财 | [哔哩哔哩](https://www.bilibili.com/opus/1268273034756620305) | [许可说明](https://www.bilibili.com/opus/1268273034756620305) |
+| Y-12 | DeepSeek 小肥鱼 单侧长麻花辫 | 2119 × 742 | 阿亮今年必发财 | [哔哩哔哩](https://www.bilibili.com/opus/1268273034756620305) | [许可说明](https://www.bilibili.com/opus/1268273034756620305) |
+| Y-13 | DeepSeek 小肥鱼 半扎公主头 | 2119 × 742 | 阿亮今年必发财 | [哔哩哔哩](https://www.bilibili.com/opus/1268273034756620305) | [许可说明](https://www.bilibili.com/opus/1268273034756620305) |
+| Y-14 | DeepSeek 小肥鱼 高单马尾 | 2119 × 742 | 阿亮今年必发财 | [哔哩哔哩](https://www.bilibili.com/opus/1268273034756620305) | [许可说明](https://www.bilibili.com/opus/1268273034756620305) |
+| Y-15 | DeepSeek 小肥鱼 侧后盘发 | 2119 × 742 | 阿亮今年必发财 | [哔哩哔哩](https://www.bilibili.com/opus/1268273034756620305) | [许可说明](https://www.bilibili.com/opus/1268273034756620305) |
+| Y-16 | DeepSeek 小肥鱼 半扎小丸子 | 2120 × 742 | 阿亮今年必发财 | [哔哩哔哩](https://www.bilibili.com/opus/1268273034756620305) | [许可说明](https://www.bilibili.com/opus/1268273034756620305) |
+| Y-17 | DeepSeek 小肥鱼 侧分刘海 | 1672 × 941 | 阿亮今年必发财 | [哔哩哔哩](https://www.bilibili.com/opus/1268273034756620305) | [许可说明](https://www.bilibili.com/opus/1268273034756620305) |
+| Y-18 | DeepSeek 小肥鱼 假小子短发 | 1672 × 941 | 阿亮今年必发财 | [哔哩哔哩](https://www.bilibili.com/opus/1268273034756620305) | [许可说明](https://www.bilibili.com/opus/1268273034756620305) |
+| Y-19 | DeepSeek 小肥鱼 深海小狼尾 | 2119 × 742 | 阿亮今年必发财 | [哔哩哔哩](https://www.bilibili.com/opus/1268273034756620305) | [许可说明](https://www.bilibili.com/opus/1268273034756620305) |
+| Y-20 | DeepSeek 小肥鱼 八字刘海 | 2119 × 742 | 阿亮今年必发财 | [哔哩哔哩](https://www.bilibili.com/opus/1268273034756620305) | [许可说明](https://www.bilibili.com/opus/1268273034756620305) |
+| Y-21 | DeepSeek 小肥鱼 蓬松水母头 | 2137 × 736 | 阿亮今年必发财 | [哔哩哔哩](https://www.bilibili.com/opus/1268273034756620305) | [许可说明](https://www.bilibili.com/opus/1268273034756620305) |
+| Y-22 | DeepSeek 小肥鱼 蓝莓泡泡辫 | 2138 × 736 | 阿亮今年必发财 | [哔哩哔哩](https://www.bilibili.com/opus/1268273034756620305) | [许可说明](https://www.bilibili.com/opus/1268273034756620305) |
+| Y-23 | DeepSeek 小肥鱼 不对称短发 | 2138 × 736 | 阿亮今年必发财 | [哔哩哔哩](https://www.bilibili.com/opus/1268273034756620305) | [许可说明](https://www.bilibili.com/opus/1268273034756620305) |
+| Y-24 | DeepSeek 小肥鱼 大小姐螺旋卷 | 2138 × 736 | 阿亮今年必发财 | [哔哩哔哩](https://www.bilibili.com/opus/1268273034756620305) | [许可说明](https://www.bilibili.com/opus/1268273034756620305) |
 
 ## 六视图补充 · 4
 

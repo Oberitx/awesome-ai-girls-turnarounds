@@ -1,7 +1,7 @@
 'use strict';
 const $ = s => document.querySelector(s);
 const {groups, files, cc, date} = catalog;
-const q = $('#query'), category = $('#category'), size = $('#size'), only = $('#only');
+const q = $('#query'), category = $('#category'), size = $('#size');
 const viewer = $('#viewer'), info = $('#info'), results = $('#results');
 const local = new Map();
 let mode = 'gallery', shown = [], active = 0, opener;
@@ -9,11 +9,11 @@ const norm = s => s.normalize('NFKC').toLowerCase().replace(/\s+/g,'');
 const esc = v => String(v).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 const outbound = (url,label,cls='') => '<a class="'+cls+'" href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc(label)+' ↗</a>';
 const imageFor = r => local.get(r.id) || r.original || '';
-const previewFor = r => local.get(r.id) || r.thumb || (r.policy ? 'previews/'+r.id+'.jpg' : '');
+const previewFor = r => local.get(r.id) || r.thumb || ('previews/'+r.id+'.jpg');
 const dims = r => r.w+' × '+r.h;
 const words = new Map(files.map(r=>[r.id,norm([r.title,r.tags,r.id,groups[r.cat],r.credit,
   r.cat===6?'六视图':'三视图',...r.links.map(x=>x[0]).filter(n=>n!=='蓝色大肥鱼')].join(' '))]));
-const picks = ['A-27','Q-02','F-03','F-28','X-02','F-05','H-03','F-31','F-40','F-08','L-03','F-33','F-22','F-18','F-12'];
+const picks = ['Z-01','Z-04','A-27','F-03','Z-02','Q-02','X-02','Y-06','F-28','F-05','H-03','L-03','F-31','F-40','F-12'];
 function rank(r){
   if(imageFor(r)) return 0;
   const pos = picks.indexOf(r.id);
@@ -26,7 +26,7 @@ function links(r){
     r.links.map(([source,url])=>outbound(url,source)).join('');
 }
 function conditions(r){
-  if(!r.policy)return '使用条件见出处';
+  if(!r.policy)return '索引缩略图 · 使用条件见出处';
   return outbound(cc,'CC BY-NC-SA 4.0')+' · '+outbound(r.policy,'许可说明');
 }
 function renderRow(r,idx){
@@ -46,7 +46,6 @@ function shareState(){
   if(q.value.trim())params.set('q',q.value.trim());
   if(category.value)params.set('group',category.value);
   if(size.value!=='0')params.set('min',size.value);
-  if(only.checked)params.set('preview','1');
   const hash=params.toString();
   try{history.replaceState(null,'',location.href.split('#')[0]+(hash?'#'+hash:''))}catch{}
 }
@@ -57,18 +56,18 @@ function draw(keep=false){
   shown=files.filter(r=>
     (!category.value||r.cat===Number(category.value)) &&
     Math.max(r.w,r.h)>=Number(size.value) &&
-    (!only.checked||previewFor(r)) &&
     terms.every(t=>words.get(r.id).includes(t))
   ).sort((a,b)=>rank(a)-rank(b));
   const count=shown.filter(previewFor).length;
+  const fullCount=shown.filter(imageFor).length;
   results.className=mode==='gallery'?'cards':'listing';
   results.innerHTML=shown.map((r,i)=>{
-    const separator=i===count&&mode==='gallery'?'<h2 class="linktitle">到出处看图 · '+(shown.length-count)+' 张</h2>':'';
+    const separator=i===count&&shown.length>count&&mode==='gallery'?'<h2 class="linktitle">到出处看图 · '+(shown.length-count)+' 张</h2>':'';
     return separator+renderRow(r,i);
   }).join('');
   $('#empty').hidden=shown.length>0;
   $('output').textContent=shown.length+' / '+files.length+' 张';
-  $('#counts').textContent=count+' 张可预览 · '+(shown.length-count)+' 张仅列出处';
+  $('#counts').textContent=fullCount?count+' 张可预览 · '+fullCount+' 张已载入原图':'全部附缩略图预览';
   for(const b of document.querySelectorAll('#quick button'))b.setAttribute('aria-pressed',String(b.dataset.key===q.value));
   for(const b of document.querySelectorAll('.switch button'))b.setAttribute('aria-pressed',String(b.id===mode));
   shareState();
@@ -83,7 +82,7 @@ function openDetail(idx){
   $('#prev').disabled=idx===0;
   $('#next').disabled=idx===shown.length-1;
   const img=thumb?'<img alt="'+esc(r.title)+'" src="'+esc(full||thumb)+'">':'';
-  const detail=full?'本机原图':thumb?'等比缩略图，原尺寸作品请打开出处':'本条仅提供链接，请前往作品页查看图片与使用条件';
+  const detail=full?'本机原图':'低分辨率缩略图预览，原尺寸作品请打开出处查看';
   $('#detail').innerHTML=img+'<div class="notes"><h2>'+esc(r.title)+'</h2><div class="meta">'+
     '<span class="id">'+r.id+'</span>'+esc(groups[r.cat])+' · '+dims(r)+'</div><p>'+esc(r.credit)+'<br>'+detail+'</p>'+
     '<div class="biglinks">'+links(r)+'</div><p>'+conditions(r)+'</p></div>';
@@ -130,7 +129,7 @@ viewer.addEventListener('touchend',e=>{
   swipe=null;
 },{passive:true});
 function reset(){
-  q.value='';category.value='';size.value='0';only.checked=false;
+  q.value='';category.value='';size.value='0';
   draw();
 }
 $('#about').onclick=()=>info.showModal();
@@ -140,7 +139,7 @@ for(const button of document.querySelectorAll('.switch button'))button.onclick=(
   if(mode!==button.id){mode=button.id;draw(true)}
 };
 q.oninput=()=>draw();
-for(const control of [category,size,only])control.onchange=()=>draw();
+for(const control of [category,size])control.onchange=()=>draw();
 groups.forEach((name,i)=>category.add(new Option(name+' ('+files.filter(r=>r.cat===i).length+')',String(i))));
 for(const text of ['全部','小白龙','哈基米','小克','大肥鱼','Codex','Q版','ZipZipPipe','六视图']){
   const b=document.createElement('button');
@@ -156,7 +155,6 @@ function loadState(){
     input.value=params.get(key)||'';
     if(input.selectedIndex<0)input.selectedIndex=0;
   }
-  only.checked=params.get('preview')==='1';
   if(viewer.open)viewer.close();
   draw();
 }
