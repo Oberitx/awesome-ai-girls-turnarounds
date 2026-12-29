@@ -10,3 +10,5 @@ Thumbs.db
 *.jpeg
 *.jpg
 !docs/previews/*.jpg
+!assets/*.png
+!assets/*.jpg
