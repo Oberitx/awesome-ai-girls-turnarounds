@@ -1,0 +1,11 @@
+dist/
+node_modules/
+*.local.*
+.DS_Store
+Thumbs.db
+*.zip
+*.png
+*.webp
+*.jpeg
+*.jpg
+!docs/previews/*.jpg
