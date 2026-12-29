@@ -3492,7 +3492,7 @@ const catalog = {
           "https://www.bilibili.com/opus/1268273034756620305"
         ]
       ],
-      "policy": null
+      "policy": "https://www.bilibili.com/opus/1268273034756620305"
     },
     {
       "id": "Y-03",
@@ -3509,7 +3509,7 @@ const catalog = {
           "https://www.bilibili.com/opus/1268273034756620305"
         ]
       ],
-      "policy": null
+      "policy": "https://www.bilibili.com/opus/1268273034756620305"
     },
     {
       "id": "Y-04",
@@ -3526,7 +3526,7 @@ const catalog = {
           "https://www.bilibili.com/opus/1268273034756620305"
         ]
       ],
-      "policy": null
+      "policy": "https://www.bilibili.com/opus/1268273034756620305"
     },
     {
       "id": "Y-05",
@@ -3543,7 +3543,7 @@ const catalog = {
           "https://www.bilibili.com/opus/1268273034756620305"
         ]
       ],
-      "policy": null
+      "policy": "https://www.bilibili.com/opus/1268273034756620305"
     },
     {
       "id": "Y-06",
@@ -3560,7 +3560,7 @@ const catalog = {
           "https://www.bilibili.com/opus/1268273034756620305"
         ]
       ],
-      "policy": null
+      "policy": "https://www.bilibili.com/opus/1268273034756620305"
     },
     {
       "id": "Y-07",
@@ -3577,7 +3577,7 @@ const catalog = {
           "https://www.bilibili.com/opus/1268273034756620305"
         ]
       ],
-      "policy": null
+      "policy": "https://www.bilibili.com/opus/1268273034756620305"
     },
     {
       "id": "Y-08",
@@ -3594,7 +3594,7 @@ const catalog = {
           "https://www.bilibili.com/opus/1268273034756620305"
         ]
       ],
-      "policy": null
+      "policy": "https://www.bilibili.com/opus/1268273034756620305"
     },
     {
       "id": "Y-09",
@@ -3611,7 +3611,7 @@ const catalog = {
           "https://www.bilibili.com/opus/1268273034756620305"
         ]
       ],
-      "policy": null
+      "policy": "https://www.bilibili.com/opus/1268273034756620305"
     },
     {
       "id": "Y-10",
@@ -3628,7 +3628,7 @@ const catalog = {
           "https://www.bilibili.com/opus/1268273034756620305"
         ]
       ],
-      "policy": null
+      "policy": "https://www.bilibili.com/opus/1268273034756620305"
     },
     {
       "id": "Y-11",
@@ -3645,7 +3645,7 @@ const catalog = {
           "https://www.bilibili.com/opus/1268273034756620305"
         ]
       ],
-      "policy": null
+      "policy": "https://www.bilibili.com/opus/1268273034756620305"
     },
     {
       "id": "Y-12",
@@ -3662,7 +3662,7 @@ const catalog = {
           "https://www.bilibili.com/opus/1268273034756620305"
         ]
       ],
-      "policy": null
+      "policy": "https://www.bilibili.com/opus/1268273034756620305"
     },
     {
       "id": "Y-13",
@@ -3679,7 +3679,7 @@ const catalog = {
           "https://www.bilibili.com/opus/1268273034756620305"
         ]
       ],
-      "policy": null
+      "policy": "https://www.bilibili.com/opus/1268273034756620305"
     },
     {
       "id": "Y-14",
@@ -3696,7 +3696,7 @@ const catalog = {
           "https://www.bilibili.com/opus/1268273034756620305"
         ]
       ],
-      "policy": null
+      "policy": "https://www.bilibili.com/opus/1268273034756620305"
     },
     {
       "id": "Y-15",
@@ -3713,7 +3713,7 @@ const catalog = {
           "https://www.bilibili.com/opus/1268273034756620305"
         ]
       ],
-      "policy": null
+      "policy": "https://www.bilibili.com/opus/1268273034756620305"
     },
     {
       "id": "Y-16",
@@ -3730,7 +3730,7 @@ const catalog = {
           "https://www.bilibili.com/opus/1268273034756620305"
         ]
       ],
-      "policy": null
+      "policy": "https://www.bilibili.com/opus/1268273034756620305"
     },
     {
       "id": "Y-17",
@@ -3747,7 +3747,7 @@ const catalog = {
           "https://www.bilibili.com/opus/1268273034756620305"
         ]
       ],
-      "policy": null
+      "policy": "https://www.bilibili.com/opus/1268273034756620305"
     },
     {
       "id": "Y-18",
@@ -3764,7 +3764,7 @@ const catalog = {
           "https://www.bilibili.com/opus/1268273034756620305"
         ]
       ],
-      "policy": null
+      "policy": "https://www.bilibili.com/opus/1268273034756620305"
     },
     {
       "id": "Y-19",
@@ -3781,7 +3781,7 @@ const catalog = {
           "https://www.bilibili.com/opus/1268273034756620305"
         ]
       ],
-      "policy": null
+      "policy": "https://www.bilibili.com/opus/1268273034756620305"
     },
     {
       "id": "Y-20",
@@ -3798,7 +3798,7 @@ const catalog = {
           "https://www.bilibili.com/opus/1268273034756620305"
         ]
       ],
-      "policy": null
+      "policy": "https://www.bilibili.com/opus/1268273034756620305"
     },
     {
       "id": "Y-21",
@@ -3815,7 +3815,7 @@ const catalog = {
           "https://www.bilibili.com/opus/1268273034756620305"
         ]
       ],
-      "policy": null
+      "policy": "https://www.bilibili.com/opus/1268273034756620305"
     },
     {
       "id": "Y-22",
@@ -3832,7 +3832,7 @@ const catalog = {
           "https://www.bilibili.com/opus/1268273034756620305"
         ]
       ],
-      "policy": null
+      "policy": "https://www.bilibili.com/opus/1268273034756620305"
     },
     {
       "id": "Y-23",
@@ -3849,7 +3849,7 @@ const catalog = {
           "https://www.bilibili.com/opus/1268273034756620305"
         ]
       ],
-      "policy": null
+      "policy": "https://www.bilibili.com/opus/1268273034756620305"
     },
     {
       "id": "Y-24",
@@ -3866,7 +3866,7 @@ const catalog = {
           "https://www.bilibili.com/opus/1268273034756620305"
         ]
       ],
-      "policy": null
+      "policy": "https://www.bilibili.com/opus/1268273034756620305"
     },
     {
       "id": "X-01",
