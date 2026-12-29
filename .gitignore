@@ -4,6 +4,7 @@ node_modules/
 .DS_Store
 Thumbs.db
 *.zip
+!AI-Girls-Index.zip
 *.png
 *.webp
 *.jpeg

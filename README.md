@@ -2,7 +2,7 @@
 
 想找小白龙的背面、哈基米的猫尾，或大肥鱼换个发型后的样子？从角色昵称出发，找到不同作者的设定，再回原帖看高清图。
 
-**[看图索引](GALLERY.md)　·　[出处导航](SOURCES.md)　·　[下载离线版源码包](https://github.com/Oberitx/awesome-ai-girls-turnarounds/archive/refs/heads/main.zip)**
+**[在线看图索引](https://oberitx.github.io/awesome-ai-girls-turnarounds/)　·　[在线出处导航](https://oberitx.github.io/awesome-ai-girls-turnarounds/#view=sources)　·　[下载离线版 ZIP](https://github.com/Oberitx/awesome-ai-girls-turnarounds/raw/refs/heads/main/AI-Girls-Index.zip)**
 
 | [双曜 · Gemini](https://github.com/Yujianjuzi/Gemini) | [鲸鱼女仆 · DeepSeek](https://selinlee.github.io/ai-moe-atlas/zh/chibi/) | [机械龙 · Codex](https://github.com/fuzhu-ai-chan/ai-chan-designs) |
 |:--:|:--:|:--:|
@@ -13,7 +13,7 @@
 
 ## 找图
 
-下载并解压后，用浏览器打开 `docs/index.html`，无需安装软件。页面里的「看图索引」与「出处导航」共用搜索和筛选。直接在 GitHub 阅读时，也可以打开上面的两个 Markdown 入口。
+下载并解压后，用浏览器打开 `AI-Girls-Index.html`，无需安装软件。页面里的「看图索引」与「出处导航」共用搜索和筛选。在 GitHub 也能直接阅读[看图索引](GALLERY.md)和[出处导航](SOURCES.md)。
 
 - 搜 `哈基米 异瞳` 能找到粉金异瞳的 C-102，搜 `小白龙` 可以比较白龙娘的不同版本。
 - 按 `/` 聚焦搜索框。点卡片看详情，用左右键或滑动翻页，按 Esc 退出。
