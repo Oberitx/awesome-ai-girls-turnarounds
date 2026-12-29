@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="查找 AI 娘的三视图、六视图和角色设定。按角色昵称、造型和画布尺寸浏览，回到原帖查阅图片与署名。">
+<title>AI 娘三视图 · 看图索引与出处导航</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg style="display:none" xmlns="http://www.w3.org/2000/svg">
+ <symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></symbol>
+ <symbol id="list" viewBox="0 0 24 24"><path d="M8 5h13M8 12h13M8 19h13M3 5h.5M3 12h.5M3 19h.5"/></symbol>
+ <symbol id="search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></symbol>
+</svg>
+<header><div class="wrap head">
+ <div class="brand"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#6956cd"/><g fill="white"><path d="M17 6Q18 20 31 21Q18 22 17 35Q15 22 4 21Q16 20 17 6"/><path d="M29 4Q29 11 36 11Q29 12 29 18Q28 12 22 11Q28 11 29 4" fill="#ffd89b"/></g></svg><h1>AI 娘三视图</h1><span class="en">MODEL SHEETS</span></div>
+ <div class="extras"><button id="about">收录说明</button><a href="https://github.com/Oberitx/awesome-ai-girls-turnarounds" target="_blank" rel="noreferrer">GitHub ↗</a></div>
+</div></header>
+<main class="wrap">
+ <div class="toolbar">
+  <div class="first">
+   <label class="finder"><svg><use href="#search"/></svg><input type="search" id="query" aria-label="搜索" placeholder="搜索角色、造型、署名或编号" autocomplete="off"><kbd>/</kbd></label>
+   <div class="switch" role="group" aria-label="切换视图">
+    <button id="gallery"><svg><use href="#grid"/></svg>看图索引</button>
+    <button id="sources"><svg><use href="#list"/></svg>出处导航</button>
+   </div>
+  </div>
+  <nav id="quick" aria-label="常用搜索"></nav>
+ </div>
+ <div class="tools">
+  <div class="stats"><output aria-live="polite"></output><span id="counts"></span></div>
+  <div class="filters">
+   <select id="category" aria-label="系列"><option value="">全部系列</option></select>
+   <select id="size" aria-label="画布长边"><option value="0">全部尺寸</option><option value="1920">长边 ≥ 1920</option><option value="3000">长边 ≥ 3000</option><option value="3840">长边 ≥ 3840</option></select>
+   <label class="only"><input type="checkbox" id="only">仅看有图</label>
+   <button id="reset">重置</button>
+  </div>
+ </div>
+ <section id="results" aria-label="索引结果"></section>
+ <noscript>请启用 JavaScript，或在 GitHub 仓库里阅读 SOURCES.md。</noscript>
+ <div id="empty" hidden>没有找到匹配的条目。<button id="again">清空筛选</button></div>
+ <footer><span id="edition"></span><a href="#top" id="toplink">回到顶部 ↑</a></footer>
+</main>
+<dialog id="viewer" aria-label="看图与出处">
+ <div class="bar"><button id="prev" aria-label="上一张">←</button><span id="position"></span><button id="next" aria-label="下一张">→</button><button class="close" aria-label="关闭">×</button></div>
+ <div id="detail"></div>
+</dialog>
+<dialog id="info" aria-label="收录说明">
+ <div class="bar"><strong>收录说明</strong><button class="close" aria-label="关闭">×</button></div>
+ <div class="notes">
+ <p id="summary"></p>
+ <p>同一角色可能有不同作者的设计。部分三视图与立绘、表情在同一张设定板上，部分侧背面由模型推定。所列尺寸是整张画布的像素数。点击图片查看详情，用左右方向键翻页，按 Esc 退出。</p>
+ <h3>署名与许可</h3>
+ <p>条目注明创作者、图片署名或收录方。收录方可能并非原作者。公开缩略图仅作等比缩小、白底合成及 JPEG 转码，保留原画幅，按 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noreferrer">CC BY-NC-SA 4.0</a> 分享。具体来源与贡献见各条目。</p>
+ <p>感谢上善无形、ZipZipPipe、甶丶、遇见橘子及各位创作者。DeepSeek 鲸鱼娘的原设出自上善无形，ZipZipPipe 创作了女仆形象。六视图还参考了 YunYueSama 的 Q 版设定，由 xiaoweigen 改编。</p>
+ <p>仅列出处的作品请到来源页核对使用条件。代码的 MIT 许可不涵盖第三方作品。<a href="https://github.com/Oberitx/awesome-ai-girls-turnarounds/issues" target="_blank" rel="noreferrer">补充作品、纠错或申请下架 ↗</a></p>
+ <section id="importer">
+ <h3>用自己的原图补齐预览</h3>
+ <p>选择设备中已有的图片。浏览器只在本机比对文件指纹，匹配成功后可看原图。图片不会上传，刷新即清除。</p>
+ <input id="files" type="file" accept="image/png,image/jpeg,image/webp" multiple aria-label="选择本地图片">
+ <p id="progress" role="status"></p>
+ </section>
+ </div>
+</dialog>
+<script src="catalog.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
