@@ -1,5 +1,5 @@
 const catalog = {
-  "date": "2026-12-27",
+  "date": "2026-12-30",
   "groups": [
     "ZipZipPipe 发布",
     "经典形象补全",
@@ -3935,6 +3935,95 @@ const catalog = {
         ]
       ],
       "policy": "https://github.com/xiaoweigen/deepseek-dafeiyu-assets/blob/main/NOTICE.md"
+    },
+    {
+      "id": "F-60",
+      "title": "灵光 LingGuang 奇幻",
+      "cat": 3,
+      "credit": "@甶丶",
+      "tags": "灵光 LingGuang 蚂蚁集团 影门怪盗 魔术师 奇幻 个人助理",
+      "w": 3000,
+      "h": 1950,
+      "sha": "9e4601e1d91426a00f9d9bc022c98ce891b001b2510a08c43cd3cf124ba3955a",
+      "links": [
+        [
+          "fuzhu-ai-chan/ai-chan-designs",
+          "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/c34ab77596b994eb6d86f8c5fd94bd604a2c5c6b/%E8%A7%92%E8%89%B2/lingguang/02_%E4%B8%89%E8%A7%86%E5%9B%BE/lingguang%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E5%A5%87%E5%B9%BB.png"
+        ]
+      ],
+      "policy": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/main/版权与授权.md"
+    },
+    {
+      "id": "F-61",
+      "title": "灵光 LingGuang 科幻",
+      "cat": 3,
+      "credit": "@甶丶",
+      "tags": "灵光 LingGuang 蚂蚁集团 棱镜辅臂 大管家 科幻 个人助理",
+      "w": 3000,
+      "h": 1950,
+      "sha": "05e0312185043fb7286fbd2ad15794ee02e24f90f5dc43c188845ea6d584d7c6",
+      "links": [
+        [
+          "fuzhu-ai-chan/ai-chan-designs",
+          "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/c34ab77596b994eb6d86f8c5fd94bd604a2c5c6b/%E8%A7%92%E8%89%B2/lingguang/02_%E4%B8%89%E8%A7%86%E5%9B%BE/lingguang%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E7%A7%91%E5%B9%BB.png"
+        ]
+      ],
+      "policy": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/main/版权与授权.md"
+    },
+    {
+      "id": "F-62",
+      "title": "商汤日日新 SenseNova 玄幻",
+      "cat": 3,
+      "credit": "@甶丶",
+      "tags": "商汤 日日新 SenseNova SenseTime 浣熊 宋明 汤铭 玄幻",
+      "w": 3000,
+      "h": 1950,
+      "sha": "1ac1558db5e3b9a54e52b73b690ed86921360ec3a8728f0e5ee4c93c6a2b4026",
+      "links": [
+        [
+          "fuzhu-ai-chan/ai-chan-designs",
+          "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/c34ab77596b994eb6d86f8c5fd94bd604a2c5c6b/%E8%A7%92%E8%89%B2/sensenova/02_%E4%B8%89%E8%A7%86%E5%9B%BE/sensenova%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E7%8E%84%E5%B9%BB.png"
+        ]
+      ],
+      "policy": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/main/版权与授权.md"
+    },
+    {
+      "id": "F-63",
+      "title": "商汤日日新 SenseNova 科幻",
+      "cat": 3,
+      "credit": "@甶丶",
+      "tags": "商汤 日日新 SenseNova SenseTime 浣熊 空间视觉 机能 科幻",
+      "w": 3000,
+      "h": 1950,
+      "sha": "9ba987e35dd7838182d5426411b7ab826cbf436ffd3f51f700713beb9d2baa14",
+      "links": [
+        [
+          "fuzhu-ai-chan/ai-chan-designs",
+          "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/c34ab77596b994eb6d86f8c5fd94bd604a2c5c6b/%E8%A7%92%E8%89%B2/sensenova/02_%E4%B8%89%E8%A7%86%E5%9B%BE/sensenova%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E7%A7%91%E5%B9%BB.png"
+        ]
+      ],
+      "policy": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/main/版权与授权.md"
+    },
+    {
+      "id": "A-28",
+      "title": "Muse 咩咩 Miemie 设定板",
+      "cat": 4,
+      "credit": "MK-21 与咩咩 (Muse)",
+      "tags": "Muse Meta 咩咩 Miemie 绵羊 小管家 设定板 表情 配色 拆解",
+      "w": 1448,
+      "h": 1086,
+      "sha": "1b1f4bae1a9c0458dd8ee9de656ab5a3c5f2395b62470119a505ffb59bff4901",
+      "links": [
+        [
+          "Me109K4C3/miemie-persona",
+          "https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/miemie-reference-sheet-v3.png"
+        ],
+        [
+          "SelinLee/ai-moe-atlas",
+          "https://github.com/SelinLee/ai-moe-atlas/blob/ba296a06f638e996c76d417a895691818914e12d/public/collected/mk21-muse-miemie/reference-sheet/original.png"
+        ]
+      ],
+      "policy": "https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/LICENSE"
     }
   ]
 };
