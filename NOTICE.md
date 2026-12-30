@@ -2,17 +2,18 @@
 
 本索引供非商业查阅与设定查找。MIT 仅适用于本项目原创程序代码。作品、角色和标识保留各自权利。本项目独立整理，与各厂商无隶属关系。
 
-[看图索引](GALLERY.md) 和 [出处导航](SOURCES.md) 逐件列出全部 221 条资料的标题、编号、署名或收录方与文件来源。仓库仅保存等比缩小、透明区域合成白底并转码的低分辨率 JPEG 缩略图，方便看图定位，不托管原始高清图；高清原图与完整使用条款请点击对应出处查看。
+[看图索引](GALLERY.md) 和 [出处导航](SOURCES.md) 逐件列出全部 226 条资料的标题、编号、署名或收录方与文件来源。仓库仅保存等比缩小、透明区域合成白底并转码的低分辨率 JPEG 缩略图，方便看图定位，不托管原始高清图；高清原图与完整使用条款请点击对应出处查看。
 
-## 附明确上游许可说明的作品（93 条）
+## 附明确上游许可说明的作品（98 条）
 
-以下条目已核对上游公开许可说明（主要为 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) 非商业共享，保留原作者及上游署名）。各作者的许可仅覆盖其有权许可的部分。
+以下条目已核对上游公开许可说明（主要为 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) 非商业共享，`A-28` 为 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)，均保留原作者及上游署名）。各作者的许可仅覆盖其有权许可的部分。
 
 | 图号 | 创作与收录 | 上游说明 |
 |---|---|---|
-| F-01 至 F-59 | 角色设计与制作 @甶丶 · Pixiv 72492206，含归档版 | [AI 娘角色库](https://github.com/fuzhu-ai-chan/ai-chan-designs) · [版权与授权](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/main/版权与授权.md) |
+| F-01 至 F-63 | 角色设计与制作 @甶丶 · Pixiv 72492206，含归档版及灵光、商汤日日新双线 | [AI 娘角色库](https://github.com/fuzhu-ai-chan/ai-chan-designs) · [版权与授权](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/main/版权与授权.md) |
 | Y-02 至 Y-24 | 上善无形原设 → 阿亮今年必发财《大肥鱼发型大赏》（原帖声明依 CC BY-NC-SA 4.0 非商业使用） | [B 站原帖](https://www.bilibili.com/opus/1268273034756620305) |
 | A-26、A-27、H-02、H-03 | 双曜（Gemini）由遇见橘子（Yujianjuzi）创作。A 系列另列 SelinLee 的收录地址 | [作者仓库](https://github.com/Yujianjuzi/Gemini) · [许可](https://github.com/Yujianjuzi/Gemini/blob/main/LICENSE.md) |
+| A-28 | Muse 咩咩（Miemie）设定板由 MK-21 与咩咩 (Muse) 创作（CC BY 4.0），另列 SelinLee 收录地址 | [作者仓库](https://github.com/Me109K4C3/miemie-persona) · [许可](https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/LICENSE) |
 | L-03 | 上善无形的鲸鱼娘 → ZipZipPipe 女仆设计 → lmy414 三视图补全 | [设定图集](https://github.com/lmy414/ai-chan-sheets) · [补全说明](https://github.com/lmy414/ai-chan-sheets/blob/main/版权与授权.md) |
 | L-09 | @甶丶 的 MiniMax 科幻导播，由 lmy414 整理分区 | [设计出处](https://xn--pssy23gqgbz2d718b.com/works/minimax-39e3cc76384f.html) · [整理记录](https://github.com/lmy414/ai-chan-sheets/blob/main/版权与授权.md) |
 | Q-02 | 上善无形 → ZipZipPipe → SelinLee 的 Q 版派生设定 | [AI 萌化百科](https://selinlee.github.io/ai-moe-atlas/zh/chibi/) |

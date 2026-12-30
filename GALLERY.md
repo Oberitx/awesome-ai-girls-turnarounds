@@ -1,6 +1,6 @@
 # 看图索引
 
-全部 221 条资料均附低分辨率缩略图预览。按表格查阅出处见[出处导航](SOURCES.md)。
+全部 226 条资料均附低分辨率缩略图预览。按表格查阅出处见[出处导航](SOURCES.md)。
 
 缩略图均为等比缩小、合成白底并转码的低分辨率 JPEG，仅作角色查找与出处导航；原尺寸图片请点击对应出处查看。已附许可说明的作品沿用对应上游许可（如 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)），其余作品权利与使用条件以原帖为准。详见[署名与说明](NOTICE.md)。
 
@@ -72,7 +72,7 @@
 | <img src="docs/previews/W-01.jpg" width="320" alt="W-01"> | **W-01 · GPT 阿巴小白龙**<br>2480 × 1396<br>Hy-He221B · 桌宠改绘<br>[Hy-He221B/WhiteDragonPet](https://github.com/Hy-He221B/WhiteDragonPet/blob/84fc5e9230399c50ac1a3d5c8cadd4f26ff66cfa/assets/turnarounds/aba.png) · 见出处 |
 | <img src="docs/previews/W-02.jpg" width="320" alt="W-02"> | **W-02 · GPT 日常小白龙**<br>1672 × 941<br>Hy-He221B · 桌宠改绘<br>[Hy-He221B/WhiteDragonPet](https://github.com/Hy-He221B/WhiteDragonPet/blob/84fc5e9230399c50ac1a3d5c8cadd4f26ff66cfa/assets/turnarounds/daily.png) · 见出处 |
 
-## 甶丶角色库 · 59
+## 甶丶角色库 · 63
 
 | 预览 | 作品与出处 |
 |---|---|
@@ -135,8 +135,12 @@
 | <img src="docs/previews/F-57.jpg" width="320" alt="F-57"> | **F-57 · 万相 Wan 旧版 科技**<br>3000 × 1950<br>@甶丶<br>[fuzhu-ai-chan/ai-chan-designs](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/b79534c0670e3302b45d9a59864a47238c3b9f23/%E8%A7%92%E8%89%B2/wan/06_%E6%97%A7%E7%89%88%E9%80%9A%E4%B9%89%E4%B8%87%E7%9B%B8_v1.18%E5%BD%92%E6%A1%A3/wan%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E7%A7%91%E6%8A%80.png) · [许可说明](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/main/版权与授权.md) |
 | <img src="docs/previews/F-58.jpg" width="320" alt="F-58"> | **F-58 · WorkBuddy 奇幻**<br>2280 × 1814<br>@甶丶<br>[fuzhu-ai-chan/ai-chan-designs](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/b79534c0670e3302b45d9a59864a47238c3b9f23/%E8%A7%92%E8%89%B2/workbuddy/02_%E4%B8%89%E8%A7%86%E5%9B%BE/workbuddy%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E5%A5%87%E5%B9%BB.png) · [蓝色大肥鱼](https://xn--pssy23gqgbz2d718b.com/works/workbuddy-621ec99f08b3.html) · [许可说明](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/main/版权与授权.md) |
 | <img src="docs/previews/F-59.jpg" width="320" alt="F-59"> | **F-59 · WorkBuddy 科技**<br>2280 × 1814<br>@甶丶<br>[fuzhu-ai-chan/ai-chan-designs](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/b79534c0670e3302b45d9a59864a47238c3b9f23/%E8%A7%92%E8%89%B2/workbuddy/02_%E4%B8%89%E8%A7%86%E5%9B%BE/workbuddy%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E7%A7%91%E6%8A%80.png) · [蓝色大肥鱼](https://xn--pssy23gqgbz2d718b.com/works/workbuddy-55b83e75f361.html) · [许可说明](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/main/版权与授权.md) |
+| <img src="docs/previews/F-60.jpg" width="320" alt="F-60"> | **F-60 · 灵光 LingGuang 奇幻**<br>3000 × 1950<br>@甶丶<br>[fuzhu-ai-chan/ai-chan-designs](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/c34ab77596b994eb6d86f8c5fd94bd604a2c5c6b/%E8%A7%92%E8%89%B2/lingguang/02_%E4%B8%89%E8%A7%86%E5%9B%BE/lingguang%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E5%A5%87%E5%B9%BB.png) · [许可说明](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/main/版权与授权.md) |
+| <img src="docs/previews/F-61.jpg" width="320" alt="F-61"> | **F-61 · 灵光 LingGuang 科幻**<br>3000 × 1950<br>@甶丶<br>[fuzhu-ai-chan/ai-chan-designs](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/c34ab77596b994eb6d86f8c5fd94bd604a2c5c6b/%E8%A7%92%E8%89%B2/lingguang/02_%E4%B8%89%E8%A7%86%E5%9B%BE/lingguang%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E7%A7%91%E5%B9%BB.png) · [许可说明](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/main/版权与授权.md) |
+| <img src="docs/previews/F-62.jpg" width="320" alt="F-62"> | **F-62 · 商汤日日新 SenseNova 玄幻**<br>3000 × 1950<br>@甶丶<br>[fuzhu-ai-chan/ai-chan-designs](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/c34ab77596b994eb6d86f8c5fd94bd604a2c5c6b/%E8%A7%92%E8%89%B2/sensenova/02_%E4%B8%89%E8%A7%86%E5%9B%BE/sensenova%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E7%8E%84%E5%B9%BB.png) · [许可说明](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/main/版权与授权.md) |
+| <img src="docs/previews/F-63.jpg" width="320" alt="F-63"> | **F-63 · 商汤日日新 SenseNova 科幻**<br>3000 × 1950<br>@甶丶<br>[fuzhu-ai-chan/ai-chan-designs](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/c34ab77596b994eb6d86f8c5fd94bd604a2c5c6b/%E8%A7%92%E8%89%B2/sensenova/02_%E4%B8%89%E8%A7%86%E5%9B%BE/sensenova%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E7%A7%91%E5%B9%BB.png) · [许可说明](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/main/版权与授权.md) |
 
-## 社区设定 · 84
+## 社区设定 · 85
 
 | 预览 | 作品与出处 |
 |---|---|
@@ -224,6 +228,7 @@
 | <img src="docs/previews/S-04.jpg" width="320" alt="S-04"> | **S-04 · MiMo 机能风**<br>1536 × 1024<br>甶丶 · shuaizenge 收录<br>[shuaizenge/ai-girls](https://github.com/shuaizenge/ai-girls/blob/0e4d101171fa1ee6034288748343346131cff62c/characters/mimo/turnarounds/fuh-bilibili-1242097128919007239-02.png) · [蓝色大肥鱼](https://xn--pssy23gqgbz2d718b.com/works/mimo202609230002.html) · 见出处 |
 | <img src="docs/previews/T-01.jpg" width="320" alt="T-01"> | **T-01 · DeepSeek Q版女仆细节**<br>1448 × 1086<br>TreapGoGo · 社区整理<br>[TreapGoGo/deepseek-whale-girl](https://github.com/TreapGoGo/deepseek-whale-girl/blob/1a47dcdbe33beb1da1b342024675cd1bc9620ed5/characters/dafeiyu/reference-sheets/dafeiyu-chibi-character-sheet.png) · 见出处 |
 | <img src="docs/previews/T-02.jpg" width="320" alt="T-02"> | **T-02 · DeepSeek 女仆细节**<br>1448 × 1086<br>TreapGoGo · 社区整理<br>[TreapGoGo/deepseek-whale-girl](https://github.com/TreapGoGo/deepseek-whale-girl/blob/1a47dcdbe33beb1da1b342024675cd1bc9620ed5/characters/dafeiyu/reference-sheets/dafeiyu-mature-character-sheet.png) · 见出处 |
+| <img src="docs/previews/A-28.jpg" width="320" alt="A-28"> | **A-28 · Muse 咩咩 Miemie 设定板**<br>1448 × 1086<br>MK-21 与咩咩 (Muse)<br>[Me109K4C3/miemie-persona](https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/miemie-reference-sheet-v3.png) · [SelinLee/ai-moe-atlas](https://github.com/SelinLee/ai-moe-atlas/blob/ba296a06f638e996c76d417a895691818914e12d/public/collected/mk21-muse-miemie/reference-sheet/original.png) · [许可说明](https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/LICENSE) |
 
 ## 大肥鱼造型 · 23
 
