@@ -1,12 +1,12 @@
 # 看图索引
 
-全部 350 条资料均附低分辨率缩略图预览。按表格查阅出处见[出处导航](SOURCES.md)。
+全部 375 条资料均附低分辨率缩略图预览。按表格查阅出处见[出处导航](SOURCES.md)。
 
 缩略图均为等比缩小、合成白底并转码的低分辨率 JPEG，仅作角色查找与出处导航；原尺寸图片请点击对应出处查看。已附许可说明的作品沿用对应上游许可（如 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)），其余作品权利与使用条件以原帖为准。详见[署名与说明](NOTICE.md)。
 
 署名栏可能列出收录方。多图原帖可按作品名定位。
 
-## ZipZipPipe 发布 · 9
+## ZipZipPipe 发布 · 10
 
 | 预览 | 作品与出处 |
 |---|---|
@@ -19,8 +19,9 @@
 | <img src="docs/previews/Z-07.jpg" width="320" alt="Z-07"> | **Z-07 · GLM 智谱阔耳狐**<br>2560 × 1440<br>ZipZipPipe<br>[哔哩哔哩](https://www.bilibili.com/opus/1238267551429951496) · 见出处 |
 | <img src="docs/previews/Z-08.jpg" width="320" alt="Z-08"> | **Z-08 · Kimi 非对称衣装**<br>2560 × 1440<br>ZipZipPipe<br>[哔哩哔哩](https://www.bilibili.com/opus/1238267551429951496) · 见出处 |
 | <img src="docs/previews/Z-09.jpg" width="320" alt="Z-09"> | **Z-09 · Qwen 千问新配色**<br>3344 × 1882<br>ZipZipPipe<br>[哔哩哔哩](https://www.bilibili.com/opus/1238267551429951496) · 见出处 |
+| <img src="docs/previews/Z-10.jpg" width="320" alt="Z-10"> | **Z-10 · Gemini 星辉猫娘 标准设定表**<br>8192 × 4608<br>ZipZipPipe<br>[ZipZipPipe 原设 · 见说明](https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/NOTICE.md) · 见出处 |
 
-## 经典形象补全 · 25
+## 经典形象补全 · 32
 
 | 预览 | 作品与出处 |
 |---|---|
@@ -31,7 +32,7 @@
 | <img src="docs/previews/L-04.jpg" width="320" alt="L-04"> | **L-04 · 文心一言 轮椅少女**<br>3171 × 1978<br>ZipZipPipe → lmy414<br>[lmy414/ai-chan-sheets](https://github.com/lmy414/ai-chan-sheets/blob/147c4a8fe6d22e6ba124067d27d3c16e3d5742f0/%E8%AE%BE%E5%AE%9A%E5%9B%BE/04_%E6%96%87%E5%BF%83%E4%B8%80%E8%A8%80%E5%A8%98/%E5%8E%9F%E5%9B%BE%E5%88%87%E7%89%87/%E6%A8%AA%E7%89%88%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_01_%E4%B8%89%E8%A7%86%E5%9B%BE_%E5%8E%9F%E5%9B%BE.png) · 见出处 |
 | <img src="docs/previews/L-05.jpg" width="320" alt="L-05"> | **L-05 · Qwen 千问**<br>3171 × 1978<br>ZipZipPipe → lmy414<br>[lmy414/ai-chan-sheets](https://github.com/lmy414/ai-chan-sheets/blob/147c4a8fe6d22e6ba124067d27d3c16e3d5742f0/%E8%AE%BE%E5%AE%9A%E5%9B%BE/05_%E9%80%9A%E4%B9%89%E5%8D%83%E9%97%AE%E5%A8%98_Qwen/%E5%8E%9F%E5%9B%BE%E5%88%87%E7%89%87/%E6%A8%AA%E7%89%88%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_01_%E4%B8%89%E8%A7%86%E5%9B%BE_%E5%8E%9F%E5%9B%BE.png) · 见出处 |
 | <img src="docs/previews/L-06.jpg" width="320" alt="L-06"> | **L-06 · Kimi 月之暗面**<br>3183 × 1972<br>ZipZipPipe → lmy414<br>[lmy414/ai-chan-sheets](https://github.com/lmy414/ai-chan-sheets/blob/147c4a8fe6d22e6ba124067d27d3c16e3d5742f0/%E8%AE%BE%E5%AE%9A%E5%9B%BE/06_Kimi%E5%A8%98_Moonshot/%E5%8E%9F%E5%9B%BE%E5%88%87%E7%89%87/%E6%A8%AA%E7%89%88%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_01_%E4%B8%89%E8%A7%86%E5%9B%BE_%E5%8E%9F%E5%9B%BE.png) · 见出处 |
-| <img src="docs/previews/L-07.jpg" width="320" alt="L-07"> | **L-07 · Seed 豆包导演**<br>3171 × 1979<br>ZipZipPipe → lmy414<br>[lmy414/ai-chan-sheets](https://github.com/lmy414/ai-chan-sheets/blob/147c4a8fe6d22e6ba124067d27d3c16e3d5742f0/%E8%AE%BE%E5%AE%9A%E5%9B%BE/07_%E8%B1%86%E5%8C%85Seed%E5%A8%98/%E5%8E%9F%E5%9B%BE%E5%88%87%E7%89%87/%E6%A8%AA%E7%89%88%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_01_%E4%B8%89%E8%A7%86%E5%9B%BE_%E5%8E%9F%E5%9B%BE.png) · 见出处 |
+| <img src="docs/previews/L-07.jpg" width="320" alt="L-07"> | **L-07 · Seed 模型娘 三视图**<br>3171 × 1979<br>ZipZipPipe → lmy414<br>[lmy414/ai-chan-sheets](https://github.com/lmy414/ai-chan-sheets/blob/147c4a8fe6d22e6ba124067d27d3c16e3d5742f0/%E8%AE%BE%E5%AE%9A%E5%9B%BE/07_%E8%B1%86%E5%8C%85Seed%E5%A8%98/%E5%8E%9F%E5%9B%BE%E5%88%87%E7%89%87/%E6%A8%AA%E7%89%88%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_01_%E4%B8%89%E8%A7%86%E5%9B%BE_%E5%8E%9F%E5%9B%BE.png) · 见出处 |
 | <img src="docs/previews/L-08.jpg" width="320" alt="L-08"> | **L-08 · MiniMax 海螺记者**<br>3171 × 1979<br>ZipZipPipe → lmy414<br>[lmy414/ai-chan-sheets](https://github.com/lmy414/ai-chan-sheets/blob/147c4a8fe6d22e6ba124067d27d3c16e3d5742f0/%E8%AE%BE%E5%AE%9A%E5%9B%BE/08_MiniMax%E5%A8%98_%E6%B5%B7%E8%9E%BAAI/%E5%8E%9F%E5%9B%BE%E5%88%87%E7%89%87/%E6%A8%AA%E7%89%88%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_01_%E4%B8%89%E8%A7%86%E5%9B%BE_%E5%8E%9F%E5%9B%BE.png) · 见出处 |
 | <img src="docs/previews/L-09.jpg" width="320" alt="L-09"> | **L-09 · MiniMax 科幻导播**<br>4808 × 2786<br>@甶丶 → lmy414<br>[lmy414/ai-chan-sheets](https://github.com/lmy414/ai-chan-sheets/blob/147c4a8fe6d22e6ba124067d27d3c16e3d5742f0/%E8%AE%BE%E5%AE%9A%E5%9B%BE/08_MiniMax%E5%A8%98_%E6%B5%B7%E8%9E%BAAI/%E7%A7%91%E5%B9%BB%E5%AF%BC%E6%92%AD%E5%BD%A2%E6%80%81/%E5%8E%9F%E5%9B%BE%E5%88%87%E7%89%87/%E6%A8%AA%E7%89%88%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_01_%E4%B8%89%E8%A7%86%E5%9B%BE_%E5%8E%9F%E5%9B%BE.png) · [许可说明](https://github.com/lmy414/ai-chan-sheets/blob/main/版权与授权.md) |
 | <img src="docs/previews/L-10.jpg" width="320" alt="L-10"> | **L-10 · MiniMax 章鱼风衣**<br>4808 × 2786<br>lmy414 · 社区补全<br>[lmy414/ai-chan-sheets](https://github.com/lmy414/ai-chan-sheets/blob/147c4a8fe6d22e6ba124067d27d3c16e3d5742f0/%E8%AE%BE%E5%AE%9A%E5%9B%BE/08_MiniMax%E5%A8%98_%E6%B5%B7%E8%9E%BAAI/%E7%AB%A0%E9%B1%BC%E9%A3%8E%E8%A1%A3%E5%BD%A2%E6%80%81/%E5%8E%9F%E5%9B%BE%E5%88%87%E7%89%87/%E6%A8%AA%E7%89%88%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_01_%E4%B8%89%E8%A7%86%E5%9B%BE_%E5%8E%9F%E5%9B%BE.png) · 见出处 |
@@ -49,6 +50,13 @@
 | <img src="docs/previews/L-23.jpg" width="320" alt="L-23"> | **L-23 · Muse 雪鸮**<br>4968 × 2860<br>lmy414 · 社区补全<br>[lmy414/ai-chan-sheets](https://github.com/lmy414/ai-chan-sheets/blob/147c4a8fe6d22e6ba124067d27d3c16e3d5742f0/%E8%AE%BE%E5%AE%9A%E5%9B%BE/19_Muse%E5%A8%98_Meta_AI/%E5%8E%9F%E5%9B%BE%E5%88%87%E7%89%87/%E6%A8%AA%E7%89%88%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_01_%E4%B8%89%E8%A7%86%E5%9B%BE_%E5%8E%9F%E5%9B%BE.png) · 见出处 |
 | <img src="docs/previews/L-24.jpg" width="320" alt="L-24"> | **L-24 · Muse 雪鸮居家**<br>4808 × 2786<br>lmy414 · 社区补全<br>[lmy414/ai-chan-sheets](https://github.com/lmy414/ai-chan-sheets/blob/147c4a8fe6d22e6ba124067d27d3c16e3d5742f0/%E8%AE%BE%E5%AE%9A%E5%9B%BE/19_Muse%E5%A8%98_Meta_AI/%E9%9B%AA%E9%B8%AE%E5%B1%85%E5%AE%B6%E5%BD%A2%E6%80%81/%E5%8E%9F%E5%9B%BE%E5%88%87%E7%89%87/%E6%A8%AA%E7%89%88%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_01_%E4%B8%89%E8%A7%86%E5%9B%BE_%E5%8E%9F%E5%9B%BE.png) · 见出处 |
 | <img src="docs/previews/L-25.jpg" width="320" alt="L-25"> | **L-25 · Llama 羊驼娘**<br>4808 × 2786<br>ZipZipPipe → lmy414<br>[lmy414/ai-chan-sheets](https://github.com/lmy414/ai-chan-sheets/blob/147c4a8fe6d22e6ba124067d27d3c16e3d5742f0/%E8%AE%BE%E5%AE%9A%E5%9B%BE/20_Llama%E5%A8%98_%E7%BE%8A%E9%A9%BC%E5%A8%98/%E5%8E%9F%E5%9B%BE%E5%88%87%E7%89%87/%E6%A8%AA%E7%89%88%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_01_%E4%B8%89%E8%A7%86%E5%9B%BE_%E5%8E%9F%E5%9B%BE.png) · 见出处 |
+| <img src="docs/previews/L-26.jpg" width="320" alt="L-26"> | **L-26 · 腾讯混元 正统形象（红围巾汉风袍）**<br>2688 × 1512<br>ZipZipPipe（正统官推） → Oberitx AI 补全<br>[Oberitx AI 补全 · 见说明](https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/NOTICE.md) · 见出处 |
+| <img src="docs/previews/L-27.jpg" width="320" alt="L-27"> | **L-27 · GPT 白龙娘 4周年礼服**<br>2688 × 1512<br>ZipZipPipe → Oberitx AI 补全<br>[Oberitx AI 补全 · 见说明](https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/NOTICE.md) · 见出处 |
+| <img src="docs/previews/L-28.jpg" width="320" alt="L-28"> | **L-28 · GPT 白龙娘 万圣节绷带裙**<br>2688 × 1512<br>ZipZipPipe → Oberitx AI 补全<br>[Oberitx AI 补全 · 见说明](https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/NOTICE.md) · 见出处 |
+| <img src="docs/previews/L-29.jpg" width="320" alt="L-29"> | **L-29 · GPT 白龙娘 圣诞红斗篷**<br>2688 × 1512<br>ZipZipPipe → Oberitx AI 补全<br>[Oberitx AI 补全 · 见说明](https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/NOTICE.md) · 见出处 |
+| <img src="docs/previews/L-30.jpg" width="320" alt="L-30"> | **L-30 · Claude 小克 圣诞红礼裙**<br>2688 × 1512<br>ZipZipPipe → Oberitx AI 补全<br>[Oberitx AI 补全 · 见说明](https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/NOTICE.md) · 见出处 |
+| <img src="docs/previews/L-31.jpg" width="320" alt="L-31"> | **L-31 · Gemini 哈基米 圣诞毛衣红裙**<br>2688 × 1512<br>ZipZipPipe → Oberitx AI 补全<br>[Oberitx AI 补全 · 见说明](https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/NOTICE.md) · 见出处 |
+| <img src="docs/previews/L-32.jpg" width="320" alt="L-32"> | **L-32 · Zcode 娘 眼罩白狐围裙**<br>2688 × 1512<br>ZipZipPipe → Oberitx AI 补全<br>[Oberitx AI 补全 · 见说明](https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/NOTICE.md) · 见出处 |
 
 ## Q 版与桌宠 · 17
 
@@ -212,7 +220,7 @@
 | <img src="docs/previews/C-133.jpg" width="320" alt="C-133"> | **C-133 · KFC 红白球衣大肥鱼三视图**<br>1678 × 937<br>署名待核<br>[蓝色大肥鱼](https://xn--pssy23gqgbz2d718b.com/works/deepseek202610230014.html) · 见出处 |
 | <img src="docs/previews/C-134.jpg" width="320" alt="C-134"> | **C-134 · 泳装小肥鱼：Q 版海蓝泳装设定集**<br>1296 × 1213<br>署名待核<br>[蓝色大肥鱼](https://xn--pssy23gqgbz2d718b.com/works/deepseek202610220012.html) · 见出处 |
 | <img src="docs/previews/C-135.jpg" width="320" alt="C-135"> | **C-135 · 泳装大肥鱼：海蓝泳装三视图设定**<br>1213 × 1296<br>署名待核<br>[蓝色大肥鱼](https://xn--pssy23gqgbz2d718b.com/works/deepseek202610220011.html) · 见出处 |
-| <img src="docs/previews/C-136.jpg" width="320" alt="C-136"> | **C-136 · 一如既往在装糖的seed小姐**<br>1536 × 1024<br>Cirnumia<br>[蓝色大肥鱼](https://xn--pssy23gqgbz2d718b.com/works/doubao202610220001.html) · 见出处 |
+| <img src="docs/previews/C-136.jpg" width="320" alt="C-136"> | **C-136 · 豆包×Seed 混搭设定（豆包头 · Seed 服）**<br>1536 × 1024<br>Cirnumia<br>[蓝色大肥鱼](https://xn--pssy23gqgbz2d718b.com/works/doubao202610220001.html) · 见出处 |
 | <img src="docs/previews/C-137.jpg" width="320" alt="C-137"> | **C-137 · DeepSeek娘 Q版角色设定图（三视图与细节拆解）**<br>2048 × 1536<br>署名待核<br>[蓝色大肥鱼](https://xn--pssy23gqgbz2d718b.com/works/deepseek202610210024.html) · 见出处 |
 | <img src="docs/previews/C-140.jpg" width="320" alt="C-140"> | **C-140 · Bing娘 角色设定表**<br>1024 × 1536<br>署名待核<br>[蓝色大肥鱼](https://xn--pssy23gqgbz2d718b.com/works/other202610170001.html) · 见出处 |
 | <img src="docs/previews/C-148.jpg" width="320" alt="C-148"> | **C-148 · Claude娘（橘白礼服ver.）人设三视图**<br>1536 × 1024<br>Ninon<br>[蓝色大肥鱼](https://xn--pssy23gqgbz2d718b.com/works/claude202610160002.html) · 见出处 |
@@ -390,3 +398,25 @@
 | <img src="docs/previews/X-02.jpg" width="320" alt="X-02"> | **X-02 · DeepSeek 古风编发**<br>1448 × 1086<br>上善无形 → ZipZipPipe → YunYueSama → xiaoweigen<br>[xiaoweigen/deepseek-dafeiyu-assets](https://github.com/xiaoweigen/deepseek-dafeiyu-assets/blob/7e7a888845877b30314d36a7f274dc3bd6f330b1/images/hanfu-braided-six-views.png) · [许可说明](https://github.com/xiaoweigen/deepseek-dafeiyu-assets/blob/main/NOTICE.md) |
 | <img src="docs/previews/X-03.jpg" width="320" alt="X-03"> | **X-03 · DeepSeek 古风盘髻**<br>1536 × 1024<br>上善无形 → ZipZipPipe → YunYueSama → xiaoweigen<br>[xiaoweigen/deepseek-dafeiyu-assets](https://github.com/xiaoweigen/deepseek-dafeiyu-assets/blob/7e7a888845877b30314d36a7f274dc3bd6f330b1/images/hanfu-bun-six-views.png) · [许可说明](https://github.com/xiaoweigen/deepseek-dafeiyu-assets/blob/main/NOTICE.md) |
 | <img src="docs/previews/X-04.jpg" width="320" alt="X-04"> | **X-04 · DeepSeek 古风披发**<br>1536 × 1024<br>上善无形 → ZipZipPipe → YunYueSama → xiaoweigen<br>[xiaoweigen/deepseek-dafeiyu-assets](https://github.com/xiaoweigen/deepseek-dafeiyu-assets/blob/7e7a888845877b30314d36a7f274dc3bd6f330b1/images/hanfu-loose-hair-six-views.png) · [许可说明](https://github.com/xiaoweigen/deepseek-dafeiyu-assets/blob/main/NOTICE.md) |
+
+## 御三家跨服换装 · 17
+
+| 预览 | 作品与出处 |
+|---|---|
+| <img src="docs/previews/O-01.jpg" width="320" alt="O-01"> | **O-01 · GPT 白龙娘 × DeepSeek 鲸鱼女仆装**<br>1344 × 756<br>Oberitx · 跨服换装 v1<br>[御三家跨服换装-v1 · 见说明](https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/NOTICE.md) · 见出处 |
+| <img src="docs/previews/O-02.jpg" width="320" alt="O-02"> | **O-02 · GPT 白龙娘 × GLM 黑白阔耳狐衣装**<br>1344 × 756<br>Oberitx · 跨服换装 v1<br>[御三家跨服换装-v1 · 见说明](https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/NOTICE.md) · 见出处 |
+| <img src="docs/previews/O-03.jpg" width="320" alt="O-03"> | **O-03 · GPT 白龙娘 × Grok 吸血鬼黑红礼裙**<br>2688 × 1512<br>Oberitx · 跨服换装 v1<br>[御三家跨服换装-v1 · 见说明](https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/NOTICE.md) · 见出处 |
+| <img src="docs/previews/O-04.jpg" width="320" alt="O-04"> | **O-04 · GPT 白龙娘 × 混元正统红围巾汉风袍**<br>2688 × 1512<br>Oberitx · 跨服换装 v1<br>[御三家跨服换装-v1 · 见说明](https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/NOTICE.md) · 见出处 |
+| <img src="docs/previews/O-05.jpg" width="320" alt="O-05"> | **O-05 · GPT 白龙娘 × Kimi 星空非对称衣装**<br>1344 × 756<br>Oberitx · 跨服换装 v1<br>[御三家跨服换装-v1 · 见说明](https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/NOTICE.md) · 见出处 |
+| <img src="docs/previews/O-06.jpg" width="320" alt="O-06"> | **O-06 · GPT 白龙娘 × Seed 白紫露脐装**<br>2688 × 1512<br>Oberitx · 跨服换装 v1<br>[御三家跨服换装-v1 · 见说明](https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/NOTICE.md) · 见出处 |
+| <img src="docs/previews/O-07.jpg" width="320" alt="O-07"> | **O-07 · Claude 小克 × DeepSeek 鲸鱼女仆装**<br>1344 × 756<br>Oberitx · 跨服换装 v1<br>[御三家跨服换装-v1 · 见说明](https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/NOTICE.md) · 见出处 |
+| <img src="docs/previews/O-08.jpg" width="320" alt="O-08"> | **O-08 · Claude 小克 × Grok 吸血鬼黑红礼裙**<br>1344 × 756<br>Oberitx · 跨服换装 v1<br>[御三家跨服换装-v1 · 见说明](https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/NOTICE.md) · 见出处 |
+| <img src="docs/previews/O-09.jpg" width="320" alt="O-09"> | **O-09 · Claude 小克 × 混元正统红围巾汉风袍**<br>2560 × 1596<br>Oberitx · 跨服换装 v1<br>[御三家跨服换装-v1 · 见说明](https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/NOTICE.md) · 见出处 |
+| <img src="docs/previews/O-10.jpg" width="320" alt="O-10"> | **O-10 · Claude 小克 × Kimi 星空非对称衣装**<br>1344 × 756<br>Oberitx · 跨服换装 v1<br>[御三家跨服换装-v1 · 见说明](https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/NOTICE.md) · 见出处 |
+| <img src="docs/previews/O-11.jpg" width="320" alt="O-11"> | **O-11 · Claude 小克 × Qwen 千问紫金国风装**<br>1344 × 756<br>Oberitx · 跨服换装 v1<br>[御三家跨服换装-v1 · 见说明](https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/NOTICE.md) · 见出处 |
+| <img src="docs/previews/O-12.jpg" width="320" alt="O-12"> | **O-12 · Claude 小克 × Seed 白紫露脐装**<br>2560 × 1596<br>Oberitx · 跨服换装 v1<br>[御三家跨服换装-v1 · 见说明](https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/NOTICE.md) · 见出处 |
+| <img src="docs/previews/O-13.jpg" width="320" alt="O-13"> | **O-13 · Gemini 哈基米 × DeepSeek 鲸鱼女仆装**<br>1344 × 756<br>Oberitx · 跨服换装 v1<br>[御三家跨服换装-v1 · 见说明](https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/NOTICE.md) · 见出处 |
+| <img src="docs/previews/O-14.jpg" width="320" alt="O-14"> | **O-14 · Gemini 哈基米 × GLM 黑白阔耳狐衣装**<br>1344 × 756<br>Oberitx · 跨服换装 v1<br>[御三家跨服换装-v1 · 见说明](https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/NOTICE.md) · 见出处 |
+| <img src="docs/previews/O-15.jpg" width="320" alt="O-15"> | **O-15 · Gemini 哈基米 × 混元正统红围巾汉风袍**<br>2560 × 1594<br>Oberitx · 跨服换装 v1<br>[御三家跨服换装-v1 · 见说明](https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/NOTICE.md) · 见出处 |
+| <img src="docs/previews/O-16.jpg" width="320" alt="O-16"> | **O-16 · Gemini 哈基米 × Qwen 千问紫金国风装**<br>1344 × 756<br>Oberitx · 跨服换装 v1<br>[御三家跨服换装-v1 · 见说明](https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/NOTICE.md) · 见出处 |
+| <img src="docs/previews/O-17.jpg" width="320" alt="O-17"> | **O-17 · Gemini 哈基米 × Seed 白紫露脐装**<br>2560 × 1594<br>Oberitx · 跨服换装 v1<br>[御三家跨服换装-v1 · 见说明](https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/NOTICE.md) · 见出处 |

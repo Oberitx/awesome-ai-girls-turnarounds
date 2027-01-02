@@ -13,7 +13,7 @@ const previewFor = r => local.get(r.id) || r.thumb || ('previews/'+r.id+'.jpg');
 const dims = r => r.w+' × '+r.h;
 const words = new Map(files.map(r=>[r.id,norm([r.title,r.tags,r.id,groups[r.cat],r.credit,
   r.cat===6?'六视图':'三视图',...r.links.map(x=>x[0]).filter(n=>n!=='蓝色大肥鱼')].join(' '))]));
-const picks = ['Z-01','Z-04','A-27','F-03','Z-02','Q-02','X-02','Y-06','F-28','F-05','H-03','L-03','F-31','F-40','F-12'];
+const picks = ['Z-10','Z-01','Z-04','L-26','A-27','F-03','Z-02','Q-02','X-02','Y-06','F-28','F-05','H-03','L-03','F-31','F-40','F-12'];
 function rank(r){
   if(imageFor(r)) return 0;
   const pos = picks.indexOf(r.id);
@@ -141,7 +141,7 @@ for(const button of document.querySelectorAll('.switch button'))button.onclick=(
 q.oninput=()=>draw();
 for(const control of [category,size])control.onchange=()=>draw();
 groups.forEach((name,i)=>category.add(new Option(name+' ('+files.filter(r=>r.cat===i).length+')',String(i))));
-for(const text of ['全部','小白龙','哈基米','小克','大肥鱼','Codex','Q版','ZipZipPipe','六视图']){
+for(const text of ['全部','小白龙','哈基米','小克','大肥鱼','跨服换装','Codex','Q版','ZipZipPipe','六视图']){
   const b=document.createElement('button');
   b.textContent=text;b.dataset.key=text==='全部'?'':text;
   b.onclick=()=>{q.value=q.value===b.dataset.key?'':b.dataset.key;draw()};
