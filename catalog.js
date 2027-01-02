@@ -1,5 +1,5 @@
 const catalog = {
-  "date": "2026-12-30",
+  "date": "2027-01-02",
   "groups": [
     "ZipZipPipe 发布",
     "经典形象补全",
@@ -4024,6 +4024,388 @@ const catalog = {
         ]
       ],
       "policy": "https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/LICENSE"
+    },
+    {
+      "id": "F-64",
+      "title": "MAGI 娘 (Sand.ai) 奇幻",
+      "cat": 3,
+      "credit": "@甶丶",
+      "tags": "MAGI Sand.ai 流沙 星穹 魔导 奇幻",
+      "w": 3000,
+      "h": 1950,
+      "sha": "14a32c8087272ac92ee615ba8d69febea6807bbaf56363be4684e365350c41a5",
+      "links": [
+        [
+          "fuzhu-ai-chan/ai-chan-designs",
+          "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/dcf81bf8fd6f34b441cc799933e68f47aefdf813/%E8%A7%92%E8%89%B2/magi/02_%E4%B8%89%E8%A7%86%E5%9B%BE/magi%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E5%A5%87%E5%B9%BB.png"
+        ]
+      ],
+      "policy": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/main/版权与授权.md"
+    },
+    {
+      "id": "F-65",
+      "title": "MAGI 娘 (Sand.ai) 科幻",
+      "cat": 3,
+      "credit": "@甶丶",
+      "tags": "MAGI Sand.ai 星砂 音画 导演 科幻",
+      "w": 3000,
+      "h": 1950,
+      "sha": "4e9cf82dbf210877fda312ae9555942ca384aa2f59af9c215ba2d4807c6efc4b",
+      "links": [
+        [
+          "fuzhu-ai-chan/ai-chan-designs",
+          "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/dcf81bf8fd6f34b441cc799933e68f47aefdf813/%E8%A7%92%E8%89%B2/magi/02_%E4%B8%89%E8%A7%86%E5%9B%BE/magi%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E7%A7%91%E5%B9%BB.png"
+        ]
+      ],
+      "policy": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/main/版权与授权.md"
+    },
+    {
+      "id": "F-66",
+      "title": "魔搭 ModelScope 奇幻",
+      "cat": 3,
+      "credit": "@甶丶",
+      "tags": "魔搭 ModelScope 松鼠娘 紫搭搭 奇幻",
+      "w": 3000,
+      "h": 1950,
+      "sha": "c5aae8dbf3c75545466cdeff9cae38b2cfe55884d38881225b5fd8a5482e9d8b",
+      "links": [
+        [
+          "fuzhu-ai-chan/ai-chan-designs",
+          "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/dcf81bf8fd6f34b441cc799933e68f47aefdf813/%E8%A7%92%E8%89%B2/modelscope/02_%E4%B8%89%E8%A7%86%E5%9B%BE/modelscope%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E5%A5%87%E5%B9%BB.png"
+        ]
+      ],
+      "policy": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/main/版权与授权.md"
+    },
+    {
+      "id": "F-67",
+      "title": "魔搭 ModelScope 科幻",
+      "cat": 3,
+      "credit": "@甶丶",
+      "tags": "魔搭 ModelScope 松鼠娘 像素机能 科幻",
+      "w": 3000,
+      "h": 1950,
+      "sha": "8e091afe80f9eb77bb238d6bd766d9d397632517394c25c920e2bc38df4a4886",
+      "links": [
+        [
+          "fuzhu-ai-chan/ai-chan-designs",
+          "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/dcf81bf8fd6f34b441cc799933e68f47aefdf813/%E8%A7%92%E8%89%B2/modelscope/02_%E4%B8%89%E8%A7%86%E5%9B%BE/modelscope%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E7%A7%91%E5%B9%BB.png"
+        ]
+      ],
+      "policy": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/main/版权与授权.md"
+    },
+    {
+      "id": "F-68",
+      "title": "中国电信星辰 TeleAI 玄幻",
+      "cat": 3,
+      "credit": "@甶丶",
+      "tags": "星辰 TeleAI 中国电信 司天监 观星 玄幻",
+      "w": 3000,
+      "h": 1950,
+      "sha": "57d08196d6a370fee02a7fe1fd92b916a9cd11c1d175c6fbdc62a78b7966ff43",
+      "links": [
+        [
+          "fuzhu-ai-chan/ai-chan-designs",
+          "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/dcf81bf8fd6f34b441cc799933e68f47aefdf813/%E8%A7%92%E8%89%B2/xingchen/02_%E4%B8%89%E8%A7%86%E5%9B%BE/xingchen%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E7%8E%84%E5%B9%BB.png"
+        ]
+      ],
+      "policy": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/main/版权与授权.md"
+    },
+    {
+      "id": "F-69",
+      "title": "中国电信星辰 TeleAI 科幻",
+      "cat": 3,
+      "credit": "@甶丶",
+      "tags": "星辰 TeleAI 中国电信 天通卫星 射电 测控 科幻",
+      "w": 3000,
+      "h": 1950,
+      "sha": "ee0d1d9892a3a62a85827215204a8273a1db579b1cdcbd5fac51a41e4b42841b",
+      "links": [
+        [
+          "fuzhu-ai-chan/ai-chan-designs",
+          "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/dcf81bf8fd6f34b441cc799933e68f47aefdf813/%E8%A7%92%E8%89%B2/xingchen/02_%E4%B8%89%E8%A7%86%E5%9B%BE/xingchen%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E7%A7%91%E5%B9%BB.png"
+        ]
+      ],
+      "policy": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/main/版权与授权.md"
+    },
+    {
+      "id": "F-70",
+      "title": "讯飞星火 iFlytek Spark 玄幻",
+      "cat": 3,
+      "credit": "@甶丶",
+      "tags": "讯飞星火 Spark iFlytek 朱雀 火官 玄幻",
+      "w": 3000,
+      "h": 1950,
+      "sha": "a7c3a7d2b772c57c4e09e9bbc3540696c1276fa7ca28802c390291e30ffe65c2",
+      "links": [
+        [
+          "fuzhu-ai-chan/ai-chan-designs",
+          "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/dcf81bf8fd6f34b441cc799933e68f47aefdf813/%E8%A7%92%E8%89%B2/xinghuo/02_%E4%B8%89%E8%A7%86%E5%9B%BE/xinghuo%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E7%8E%84%E5%B9%BB.png"
+        ]
+      ],
+      "policy": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/main/版权与授权.md"
+    },
+    {
+      "id": "F-71",
+      "title": "讯飞星火 iFlytek Spark 科幻",
+      "cat": 3,
+      "credit": "@甶丶",
+      "tags": "讯飞星火 Spark iFlytek 声学 同传 科幻",
+      "w": 3000,
+      "h": 1950,
+      "sha": "ad907a8645729ce78cb39b5641cbe30132997b00749e0c2506816bce8a1653f7",
+      "links": [
+        [
+          "fuzhu-ai-chan/ai-chan-designs",
+          "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/dcf81bf8fd6f34b441cc799933e68f47aefdf813/%E8%A7%92%E8%89%B2/xinghuo/02_%E4%B8%89%E8%A7%86%E5%9B%BE/xinghuo%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E7%A7%91%E5%B9%BB.png"
+        ]
+      ],
+      "policy": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/main/版权与授权.md"
+    },
+    {
+      "id": "C-158",
+      "title": "Claude 娘 三视图（404 公寓版）",
+      "cat": 4,
+      "credit": "new-bie-bit",
+      "tags": "Claude 小克 铜橙 404公寓 三视图",
+      "w": 768,
+      "h": 1024,
+      "sha": "4dc0a651fb56718d6e60bf91a3be8681eebf6fb382039a1acadbd900c00b13de",
+      "links": [
+        [
+          "new-bie-bit/AI-Chan-Studio",
+          "https://github.com/new-bie-bit/AI-Chan-Studio/blob/47b438f128249f18a800654bbc8c05826b6544cd/Claude/turnaround.png"
+        ]
+      ],
+      "policy": null
+    },
+    {
+      "id": "C-159",
+      "title": "DeepSeek 大肥鱼 三视图（404 公寓版）",
+      "cat": 4,
+      "credit": "new-bie-bit",
+      "tags": "DeepSeek 大肥鱼 鲸鱼娘 女仆 404公寓 三视图",
+      "w": 768,
+      "h": 1024,
+      "sha": "3f7aa07baa4f0714fc6ff43009f373536bba7fb4ab16e97ef325516fbd802f05",
+      "links": [
+        [
+          "new-bie-bit/AI-Chan-Studio",
+          "https://github.com/new-bie-bit/AI-Chan-Studio/blob/47b438f128249f18a800654bbc8c05826b6544cd/DeepSeek/turnaround.png"
+        ]
+      ],
+      "policy": null
+    },
+    {
+      "id": "C-160",
+      "title": "豆包娘 三视图（404 公寓版）",
+      "cat": 4,
+      "credit": "new-bie-bit",
+      "tags": "豆包 Doubao 红围巾 黑西装 404公寓 三视图",
+      "w": 768,
+      "h": 1024,
+      "sha": "d753af19e0e81b42a16922e487dc6f09c4cc94c2d0e7eceb1be6ef7f76aa6dac",
+      "links": [
+        [
+          "new-bie-bit/AI-Chan-Studio",
+          "https://github.com/new-bie-bit/AI-Chan-Studio/blob/47b438f128249f18a800654bbc8c05826b6544cd/Doubao/turnaround.png"
+        ]
+      ],
+      "policy": null
+    },
+    {
+      "id": "C-161",
+      "title": "文心 Flash 娘 三视图（404 公寓版）",
+      "cat": 4,
+      "credit": "new-bie-bit",
+      "tags": "文心 ERNIE 百度 Flash 贝雷帽 404公寓 三视图",
+      "w": 1536,
+      "h": 1024,
+      "sha": "04aa0ded0dbea6ebcf8be5d593d15c86558b56969fd42e32deaa829e1b757394",
+      "links": [
+        [
+          "new-bie-bit/AI-Chan-Studio",
+          "https://github.com/new-bie-bit/AI-Chan-Studio/blob/47b438f128249f18a800654bbc8c05826b6544cd/ERNIE/turnaround.png"
+        ]
+      ],
+      "policy": null
+    },
+    {
+      "id": "C-162",
+      "title": "GPT 白龙娘 三视图（404 公寓版）",
+      "cat": 4,
+      "credit": "new-bie-bit",
+      "tags": "GPT ChatGPT 小白龙 白龙娘 404公寓 三视图",
+      "w": 768,
+      "h": 1024,
+      "sha": "67555b9426a1d89e7c18ad6675ac751419dbfdf47b0751b7d62c45e1e205dd8b",
+      "links": [
+        [
+          "new-bie-bit/AI-Chan-Studio",
+          "https://github.com/new-bie-bit/AI-Chan-Studio/blob/47b438f128249f18a800654bbc8c05826b6544cd/GPT/turnaround.png"
+        ]
+      ],
+      "policy": null
+    },
+    {
+      "id": "C-163",
+      "title": "冬装蓝鲸少女三视图",
+      "cat": 4,
+      "credit": "Sakirs落笙",
+      "tags": "DeepSeek 大肥鱼 蓝鲸 冬装 帽兜 三视图",
+      "w": 960,
+      "h": 540,
+      "sha": "514d1fc0c57005af32ba29e4b750fec9e2ba8df1fc812d4ef45684c6c13492a7",
+      "links": [
+        [
+          "蓝色大肥鱼",
+          "https://xn--pssy23gqgbz2d718b.com/works/deepseek202611220002.html"
+        ],
+        [
+          "哔哩哔哩",
+          "https://b23.tv/RAbhfI7"
+        ]
+      ],
+      "policy": null
+    },
+    {
+      "id": "C-164",
+      "title": "蓝色大肥鱼 Q 版女仆三视图（双尾）",
+      "cat": 4,
+      "credit": "YaoKing",
+      "tags": "DeepSeek 大肥鱼 蓝鲸 Q版 女仆 鲸尾 三视图",
+      "w": 1792,
+      "h": 576,
+      "sha": "a89416b8f288aedc34fe112e8e31f06503337186e9ac5be87ae2fb2d111fa416",
+      "links": [
+        [
+          "蓝色大肥鱼",
+          "https://xn--pssy23gqgbz2d718b.com/works/deepseek202610300008.html"
+        ],
+        [
+          "抖音",
+          "https://www.douyin.com/user/MS4wLjABAAAAdlKDz1y2Fdxq7DipE5bpbUBMQBLbW-0bCwL91WTton0"
+        ]
+      ],
+      "policy": null
+    },
+    {
+      "id": "C-165",
+      "title": "Codex 娘 睡衣小龙三视图",
+      "cat": 4,
+      "credit": "ZipZipPipe",
+      "tags": "Codex 小龙娘 白龙 睡衣 拖鞋 三视图",
+      "w": 2048,
+      "h": 1152,
+      "sha": "adaaa919cc92b7dd4f2388b64109c3ec3e16e41c88d566786fc9a437d7457898",
+      "links": [
+        [
+          "蓝色大肥鱼",
+          "https://xn--pssy23gqgbz2d718b.com/works/codex.html"
+        ]
+      ],
+      "policy": null
+    },
+    {
+      "id": "C-166",
+      "title": "DeepSeek 娘 Q 版鲸鱼女仆三视图",
+      "cat": 4,
+      "credit": "署名待核",
+      "tags": "DeepSeek 大肥鱼 鲸鱼女仆 Q版 三视图",
+      "w": 1200,
+      "h": 675,
+      "sha": "f9994b94f362ecae21f18eb13d64cf40b0b70a1568a8a3c3aa366c754fa8e74e",
+      "links": [
+        [
+          "蓝色大肥鱼",
+          "https://xn--pssy23gqgbz2d718b.com/works/deepseek-ecae21f18eb1.html"
+        ]
+      ],
+      "policy": null
+    },
+    {
+      "id": "C-167",
+      "title": "大肥鱼 · 12 灯塔看守",
+      "cat": 4,
+      "credit": "上善无形 → ZipZipPipe → July → 11的小鲸",
+      "tags": "DeepSeek 大肥鱼 换装 12 灯塔看守 贝雷帽 11的小鲸 三视图",
+      "w": 6480,
+      "h": 3840,
+      "sha": "d1c7d1a8c45b74a10872e2d7858e545be5c926973714663e1989497d40ead007",
+      "links": [
+        [
+          "哔哩哔哩",
+          "https://www.bilibili.com/opus/1282430483885457429"
+        ]
+      ],
+      "policy": "https://www.bilibili.com/opus/1282430483885457429"
+    },
+    {
+      "id": "C-168",
+      "title": "大肥鱼 · 15 墨蓝课堂（清甜）",
+      "cat": 4,
+      "credit": "上善无形 → ZipZipPipe → July → 11的小鲸",
+      "tags": "DeepSeek 大肥鱼 换装 15 墨蓝课堂 清甜 学院 11的小鲸 三视图",
+      "w": 3840,
+      "h": 2160,
+      "sha": "fc1c53dbfd06595139b9f02160b2df59b15034fdfd59de1c8b876c1c6c9c67bc",
+      "links": [
+        [
+          "哔哩哔哩",
+          "https://www.bilibili.com/opus/1282430483885457429"
+        ]
+      ],
+      "policy": "https://www.bilibili.com/opus/1282430483885457429"
+    },
+    {
+      "id": "C-169",
+      "title": "大肥鱼 · 19 加冕礼服",
+      "cat": 4,
+      "credit": "上善无形 → ZipZipPipe → July → 11的小鲸",
+      "tags": "DeepSeek 大肥鱼 换装 19 加冕礼服 皇冠 长裙 11的小鲸 三视图",
+      "w": 6480,
+      "h": 3840,
+      "sha": "6c3f999a3f45d883557b887a002d0003e4fb051b85128e79cbd39fe24d0afe25",
+      "links": [
+        [
+          "哔哩哔哩",
+          "https://www.bilibili.com/opus/1282430483885457429"
+        ]
+      ],
+      "policy": "https://www.bilibili.com/opus/1282430483885457429"
+    },
+    {
+      "id": "C-170",
+      "title": "大肥鱼 · 20 鼠尾草书房（双露肩）",
+      "cat": 4,
+      "credit": "上善无形 → ZipZipPipe → July → 11的小鲸",
+      "tags": "DeepSeek 大肥鱼 换装 20 鼠尾草书房 双露肩 古风 11的小鲸 三视图",
+      "w": 3840,
+      "h": 2160,
+      "sha": "e51843747d53dbd9506c45ea5e1871b5e5dc490423ab02d16bbe1679dbe3cb7e",
+      "links": [
+        [
+          "哔哩哔哩",
+          "https://www.bilibili.com/opus/1282430483885457429"
+        ]
+      ],
+      "policy": "https://www.bilibili.com/opus/1282430483885457429"
+    },
+    {
+      "id": "C-171",
+      "title": "大肥鱼 · 21 日常茶会",
+      "cat": 4,
+      "credit": "上善无形 → ZipZipPipe → July → 11的小鲸",
+      "tags": "DeepSeek 大肥鱼 换装 21 日常茶会 洛丽塔 蓝白 11的小鲸 三视图",
+      "w": 6480,
+      "h": 3840,
+      "sha": "6e21a35a20e1fa7ae939dc946c420f4d2e57c5ae0eecc9a5fcc910149ae00808",
+      "links": [
+        [
+          "哔哩哔哩",
+          "https://www.bilibili.com/opus/1282430483885457429"
+        ]
+      ],
+      "policy": "https://www.bilibili.com/opus/1282430483885457429"
     }
   ]
 };
