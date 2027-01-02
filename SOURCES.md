@@ -1,6 +1,6 @@
 # 出处导航
 
-226 条资料，包含三视图、综合设定及六视图。也可以打开[看图索引](GALLERY.md)。
+248 条资料，包含三视图、综合设定及六视图。也可以打开[看图索引](GALLERY.md)。
 
 缩略图均为等比缩小、合成白底并转码的低分辨率 JPEG，仅作角色查找与出处导航；原尺寸图片请点击对应出处查看。已附许可说明的作品沿用对应上游许可（如 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)），其余作品权利与使用条件以原帖为准。详见[署名与说明](NOTICE.md)。
 
@@ -72,7 +72,7 @@
 | W-01 | GPT 阿巴小白龙 | 2480 × 1396 | Hy-He221B · 桌宠改绘 | [Hy-He221B/WhiteDragonPet](https://github.com/Hy-He221B/WhiteDragonPet/blob/84fc5e9230399c50ac1a3d5c8cadd4f26ff66cfa/assets/turnarounds/aba.png) | 见出处 |
 | W-02 | GPT 日常小白龙 | 1672 × 941 | Hy-He221B · 桌宠改绘 | [Hy-He221B/WhiteDragonPet](https://github.com/Hy-He221B/WhiteDragonPet/blob/84fc5e9230399c50ac1a3d5c8cadd4f26ff66cfa/assets/turnarounds/daily.png) | 见出处 |
 
-## 甶丶角色库 · 63
+## 甶丶角色库 · 71
 
 | 编号 | 作品 | 画布 | 署名或收录方 | 来源 | 使用条件 |
 |---|---|---|---|---|---|
@@ -139,8 +139,16 @@
 | F-61 | 灵光 LingGuang 科幻 | 3000 × 1950 | @甶丶 | [fuzhu-ai-chan/ai-chan-designs](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/c34ab77596b994eb6d86f8c5fd94bd604a2c5c6b/%E8%A7%92%E8%89%B2/lingguang/02_%E4%B8%89%E8%A7%86%E5%9B%BE/lingguang%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E7%A7%91%E5%B9%BB.png) | [许可说明](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/main/版权与授权.md) |
 | F-62 | 商汤日日新 SenseNova 玄幻 | 3000 × 1950 | @甶丶 | [fuzhu-ai-chan/ai-chan-designs](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/c34ab77596b994eb6d86f8c5fd94bd604a2c5c6b/%E8%A7%92%E8%89%B2/sensenova/02_%E4%B8%89%E8%A7%86%E5%9B%BE/sensenova%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E7%8E%84%E5%B9%BB.png) | [许可说明](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/main/版权与授权.md) |
 | F-63 | 商汤日日新 SenseNova 科幻 | 3000 × 1950 | @甶丶 | [fuzhu-ai-chan/ai-chan-designs](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/c34ab77596b994eb6d86f8c5fd94bd604a2c5c6b/%E8%A7%92%E8%89%B2/sensenova/02_%E4%B8%89%E8%A7%86%E5%9B%BE/sensenova%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E7%A7%91%E5%B9%BB.png) | [许可说明](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/main/版权与授权.md) |
+| F-64 | MAGI 娘 (Sand.ai) 奇幻 | 3000 × 1950 | @甶丶 | [fuzhu-ai-chan/ai-chan-designs](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/dcf81bf8fd6f34b441cc799933e68f47aefdf813/%E8%A7%92%E8%89%B2/magi/02_%E4%B8%89%E8%A7%86%E5%9B%BE/magi%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E5%A5%87%E5%B9%BB.png) | [许可说明](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/main/版权与授权.md) |
+| F-65 | MAGI 娘 (Sand.ai) 科幻 | 3000 × 1950 | @甶丶 | [fuzhu-ai-chan/ai-chan-designs](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/dcf81bf8fd6f34b441cc799933e68f47aefdf813/%E8%A7%92%E8%89%B2/magi/02_%E4%B8%89%E8%A7%86%E5%9B%BE/magi%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E7%A7%91%E5%B9%BB.png) | [许可说明](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/main/版权与授权.md) |
+| F-66 | 魔搭 ModelScope 奇幻 | 3000 × 1950 | @甶丶 | [fuzhu-ai-chan/ai-chan-designs](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/dcf81bf8fd6f34b441cc799933e68f47aefdf813/%E8%A7%92%E8%89%B2/modelscope/02_%E4%B8%89%E8%A7%86%E5%9B%BE/modelscope%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E5%A5%87%E5%B9%BB.png) | [许可说明](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/main/版权与授权.md) |
+| F-67 | 魔搭 ModelScope 科幻 | 3000 × 1950 | @甶丶 | [fuzhu-ai-chan/ai-chan-designs](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/dcf81bf8fd6f34b441cc799933e68f47aefdf813/%E8%A7%92%E8%89%B2/modelscope/02_%E4%B8%89%E8%A7%86%E5%9B%BE/modelscope%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E7%A7%91%E5%B9%BB.png) | [许可说明](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/main/版权与授权.md) |
+| F-68 | 中国电信星辰 TeleAI 玄幻 | 3000 × 1950 | @甶丶 | [fuzhu-ai-chan/ai-chan-designs](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/dcf81bf8fd6f34b441cc799933e68f47aefdf813/%E8%A7%92%E8%89%B2/xingchen/02_%E4%B8%89%E8%A7%86%E5%9B%BE/xingchen%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E7%8E%84%E5%B9%BB.png) | [许可说明](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/main/版权与授权.md) |
+| F-69 | 中国电信星辰 TeleAI 科幻 | 3000 × 1950 | @甶丶 | [fuzhu-ai-chan/ai-chan-designs](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/dcf81bf8fd6f34b441cc799933e68f47aefdf813/%E8%A7%92%E8%89%B2/xingchen/02_%E4%B8%89%E8%A7%86%E5%9B%BE/xingchen%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E7%A7%91%E5%B9%BB.png) | [许可说明](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/main/版权与授权.md) |
+| F-70 | 讯飞星火 iFlytek Spark 玄幻 | 3000 × 1950 | @甶丶 | [fuzhu-ai-chan/ai-chan-designs](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/dcf81bf8fd6f34b441cc799933e68f47aefdf813/%E8%A7%92%E8%89%B2/xinghuo/02_%E4%B8%89%E8%A7%86%E5%9B%BE/xinghuo%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E7%8E%84%E5%B9%BB.png) | [许可说明](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/main/版权与授权.md) |
+| F-71 | 讯飞星火 iFlytek Spark 科幻 | 3000 × 1950 | @甶丶 | [fuzhu-ai-chan/ai-chan-designs](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/dcf81bf8fd6f34b441cc799933e68f47aefdf813/%E8%A7%92%E8%89%B2/xinghuo/02_%E4%B8%89%E8%A7%86%E5%9B%BE/xinghuo%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E7%A7%91%E5%B9%BB.png) | [许可说明](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/main/版权与授权.md) |
 
-## 社区设定 · 85
+## 社区设定 · 99
 
 | 编号 | 作品 | 画布 | 署名或收录方 | 来源 | 使用条件 |
 |---|---|---|---|---|---|
@@ -229,6 +237,20 @@
 | T-01 | DeepSeek Q版女仆细节 | 1448 × 1086 | TreapGoGo · 社区整理 | [TreapGoGo/deepseek-whale-girl](https://github.com/TreapGoGo/deepseek-whale-girl/blob/1a47dcdbe33beb1da1b342024675cd1bc9620ed5/characters/dafeiyu/reference-sheets/dafeiyu-chibi-character-sheet.png) | 见出处 |
 | T-02 | DeepSeek 女仆细节 | 1448 × 1086 | TreapGoGo · 社区整理 | [TreapGoGo/deepseek-whale-girl](https://github.com/TreapGoGo/deepseek-whale-girl/blob/1a47dcdbe33beb1da1b342024675cd1bc9620ed5/characters/dafeiyu/reference-sheets/dafeiyu-mature-character-sheet.png) | 见出处 |
 | A-28 | Muse 咩咩 Miemie 设定板 | 1448 × 1086 | MK-21 与咩咩 (Muse) | [Me109K4C3/miemie-persona](https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/miemie-reference-sheet-v3.png) · [SelinLee/ai-moe-atlas](https://github.com/SelinLee/ai-moe-atlas/blob/ba296a06f638e996c76d417a895691818914e12d/public/collected/mk21-muse-miemie/reference-sheet/original.png) | [许可说明](https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/LICENSE) |
+| C-158 | Claude 娘 三视图（404 公寓版） | 768 × 1024 | new-bie-bit | [new-bie-bit/AI-Chan-Studio](https://github.com/new-bie-bit/AI-Chan-Studio/blob/47b438f128249f18a800654bbc8c05826b6544cd/Claude/turnaround.png) | 见出处 |
+| C-159 | DeepSeek 大肥鱼 三视图（404 公寓版） | 768 × 1024 | new-bie-bit | [new-bie-bit/AI-Chan-Studio](https://github.com/new-bie-bit/AI-Chan-Studio/blob/47b438f128249f18a800654bbc8c05826b6544cd/DeepSeek/turnaround.png) | 见出处 |
+| C-160 | 豆包娘 三视图（404 公寓版） | 768 × 1024 | new-bie-bit | [new-bie-bit/AI-Chan-Studio](https://github.com/new-bie-bit/AI-Chan-Studio/blob/47b438f128249f18a800654bbc8c05826b6544cd/Doubao/turnaround.png) | 见出处 |
+| C-161 | 文心 Flash 娘 三视图（404 公寓版） | 1536 × 1024 | new-bie-bit | [new-bie-bit/AI-Chan-Studio](https://github.com/new-bie-bit/AI-Chan-Studio/blob/47b438f128249f18a800654bbc8c05826b6544cd/ERNIE/turnaround.png) | 见出处 |
+| C-162 | GPT 白龙娘 三视图（404 公寓版） | 768 × 1024 | new-bie-bit | [new-bie-bit/AI-Chan-Studio](https://github.com/new-bie-bit/AI-Chan-Studio/blob/47b438f128249f18a800654bbc8c05826b6544cd/GPT/turnaround.png) | 见出处 |
+| C-163 | 冬装蓝鲸少女三视图 | 960 × 540 | Sakirs落笙 | [蓝色大肥鱼](https://xn--pssy23gqgbz2d718b.com/works/deepseek202611220002.html) · [哔哩哔哩](https://b23.tv/RAbhfI7) | 见出处 |
+| C-164 | 蓝色大肥鱼 Q 版女仆三视图（双尾） | 1792 × 576 | YaoKing | [蓝色大肥鱼](https://xn--pssy23gqgbz2d718b.com/works/deepseek202610300008.html) · [抖音](https://www.douyin.com/user/MS4wLjABAAAAdlKDz1y2Fdxq7DipE5bpbUBMQBLbW-0bCwL91WTton0) | 见出处 |
+| C-165 | Codex 娘 睡衣小龙三视图 | 2048 × 1152 | ZipZipPipe | [蓝色大肥鱼](https://xn--pssy23gqgbz2d718b.com/works/codex.html) | 见出处 |
+| C-166 | DeepSeek 娘 Q 版鲸鱼女仆三视图 | 1200 × 675 | 署名待核 | [蓝色大肥鱼](https://xn--pssy23gqgbz2d718b.com/works/deepseek-ecae21f18eb1.html) | 见出处 |
+| C-167 | 大肥鱼 · 12 灯塔看守 | 6480 × 3840 | 上善无形 → ZipZipPipe → July → 11的小鲸 | [哔哩哔哩](https://www.bilibili.com/opus/1282430483885457429) | [许可说明](https://www.bilibili.com/opus/1282430483885457429) |
+| C-168 | 大肥鱼 · 15 墨蓝课堂（清甜） | 3840 × 2160 | 上善无形 → ZipZipPipe → July → 11的小鲸 | [哔哩哔哩](https://www.bilibili.com/opus/1282430483885457429) | [许可说明](https://www.bilibili.com/opus/1282430483885457429) |
+| C-169 | 大肥鱼 · 19 加冕礼服 | 6480 × 3840 | 上善无形 → ZipZipPipe → July → 11的小鲸 | [哔哩哔哩](https://www.bilibili.com/opus/1282430483885457429) | [许可说明](https://www.bilibili.com/opus/1282430483885457429) |
+| C-170 | 大肥鱼 · 20 鼠尾草书房（双露肩） | 3840 × 2160 | 上善无形 → ZipZipPipe → July → 11的小鲸 | [哔哩哔哩](https://www.bilibili.com/opus/1282430483885457429) | [许可说明](https://www.bilibili.com/opus/1282430483885457429) |
+| C-171 | 大肥鱼 · 21 日常茶会 | 6480 × 3840 | 上善无形 → ZipZipPipe → July → 11的小鲸 | [哔哩哔哩](https://www.bilibili.com/opus/1282430483885457429) | [许可说明](https://www.bilibili.com/opus/1282430483885457429) |
 
 ## 大肥鱼造型 · 23
 

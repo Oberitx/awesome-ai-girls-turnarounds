@@ -4,7 +4,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.png">
     <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.png">
-    <img alt="AI 娘三视图 · 226 份角色设定看图索引与出处导航" src="assets/hero-light.png" width="100%">
+    <img alt="AI 娘三视图 · 248 份角色设定看图索引与出处导航" src="assets/hero-light.png" width="100%">
   </picture>
 </a>
 
@@ -22,7 +22,7 @@
 
 ## 在线看图站预览
 
-想找小白龙的背面、哈基米的猫尾，或大肥鱼换个发型后的样子？打开在线索引即可**按角色昵称、造型与画布分辨率秒找全部 226 份设定**，桌面与移动端自适应，支持深浅双主题与键盘翻页。
+想找小白龙的背面、哈基米的猫尾，或大肥鱼换个发型后的样子？打开在线索引即可**按角色昵称、造型与画布分辨率秒找全部 248 份设定**，桌面与移动端自适应，支持深浅双主题与键盘翻页。
 
 <div align="center">
   <a href="https://oberitx.github.io/awesome-ai-girls-turnarounds/">
@@ -101,22 +101,28 @@
   <a href="https://oberitx.github.io/awesome-ai-girls-turnarounds/#q=%E7%81%B5%E5%85%89">灵光</a> ·
   <a href="https://oberitx.github.io/awesome-ai-girls-turnarounds/#q=%E6%97%A5%E6%97%A5%E6%96%B0">商汤日日新</a> ·
   <a href="https://oberitx.github.io/awesome-ai-girls-turnarounds/#q=%E5%92%A9%E5%92%A9">Muse 咩咩</a> ·
+  <a href="https://oberitx.github.io/awesome-ai-girls-turnarounds/#q=MAGI">MAGI</a> ·
+  <a href="https://oberitx.github.io/awesome-ai-girls-turnarounds/#q=%E9%AD%94%E6%90%AD">魔搭</a> ·
+  <a href="https://oberitx.github.io/awesome-ai-girls-turnarounds/#q=%E6%98%9F%E8%BE%B0">星辰</a> ·
+  <a href="https://oberitx.github.io/awesome-ai-girls-turnarounds/#q=%E8%AE%AF%E9%A3%9E%E6%98%9F%E7%81%AB">讯飞星火</a> ·
+  <a href="https://oberitx.github.io/awesome-ai-girls-turnarounds/#q=%E6%96%87%E5%BF%83">文心</a> ·
+  <a href="https://oberitx.github.io/awesome-ai-girls-turnarounds/#q=11%E7%9A%84%E5%B0%8F%E9%B2%B8">大肥鱼五套换装</a> ·
   <a href="https://oberitx.github.io/awesome-ai-girls-turnarounds/#q=%E8%B1%86%E5%8C%85">豆包</a>
 </p>
 
 ---
 
-## 收录范围 · 226 份设定
+## 收录范围 · 248 份设定
 
-更新于 2026 年 12 月 30 日，收录 **226 个不重复文件**（222 张三视图与综合设定图 + 4 张六视图），**全部附 560px 低分辨率缩略图预览**以便直接看图查找；高清原图请点击对应出处前往原帖查看。
+更新于 2027 年 1 月 2 日，收录 **248 个不重复文件**（244 张三视图与综合设定图 + 4 张六视图），**全部附 560px 低分辨率缩略图预览**以便直接看图查找；高清原图请点击对应出处前往原帖查看。
 
 | 系列 | 数量 | 主要内容 | 在线浏览 |
 | :--- | :---: | :--- | :---: |
 | **01 · ZipZipPipe 发布** | 9 | 白龙娘、黑龙娘、Codex 小龙娘、鲸鱼女仆、智谱阔耳狐等代表设定 | [查看 9 张 ↗](https://oberitx.github.io/awesome-ai-girls-turnarounds/#group=0) |
 | **02 · 经典形象补全** | 25 | 经典立绘的正／侧／背面三视图补全与配件拆解 | [查看 25 张 ↗](https://oberitx.github.io/awesome-ai-girls-turnarounds/#group=1) |
 | **03 · Q 版与桌宠** | 17 | Q 版二头身三视图、桌宠参考与多角色萌化设定 | [查看 17 张 ↗](https://oberitx.github.io/awesome-ai-girls-turnarounds/#group=2) |
-| **04 · 甶丶角色库** | 63 | `@甶丶` 系列完整 AI 娘角色三视图（新增灵光、商汤日日新双线） | [查看 63 张 ↗](https://oberitx.github.io/awesome-ai-girls-turnarounds/#group=3) |
-| **05 · 社区设定** | 85 | 双曜 Gemini、Muse 咩咩设定板、社区同人投稿及各平台衍生版本 | [查看 85 张 ↗](https://oberitx.github.io/awesome-ai-girls-turnarounds/#group=4) |
+| **04 · 甶丶角色库** | 71 | `@甶丶` 系列完整 AI 娘角色三视图（含灵光、商汤日日新、MAGI、魔搭、星辰、讯飞星火双线） | [查看 71 张 ↗](https://oberitx.github.io/awesome-ai-girls-turnarounds/#group=3) |
+| **05 · 社区设定** | 99 | 双曜 Gemini、Muse 咩咩、404 公寓 5 人组、大肥鱼五套换装及各社区衍生版本 | [查看 99 张 ↗](https://oberitx.github.io/awesome-ai-girls-turnarounds/#group=4) |
 | **06 · 大肥鱼造型** | 23 | DeepSeek 鲸鱼娘 23 款不同发型三视图大赏 | [查看 23 张 ↗](https://oberitx.github.io/awesome-ai-girls-turnarounds/#group=5) |
 | **07 · 六视图补充** | 4 | 含多角度细节与古风编发的六视图设定板 | [查看 4 张 ↗](https://oberitx.github.io/awesome-ai-girls-turnarounds/#group=6) |
 
@@ -127,13 +133,13 @@
 - **组合词精确找图**：支持空格多词检索，例如搜 `哈基米 异瞳` 可直接定位粉金异瞳 `C-102`，搜 `小白龙` 可横向比较白龙娘不同版本。
 - **键盘流快速浏览**：按 `/` 聚焦搜索框，点击卡片放大看详情，用 `←` / `→` 或触屏左右滑动翻页，按 `Esc` 退出。
 - **本机挂载高清原图（零上传）**：点右上角「收录说明」选择自己电脑上保存的原图，浏览器只在本机比对 SHA-256 指纹，匹配后即可在本页直接升级为高清原图预览；文件改名不影响匹配，图片不会上传，刷新即清除。
-- **单文件离线使用**：下载 [AI-Girls-Index.zip](https://github.com/Oberitx/awesome-ai-girls-turnarounds/raw/refs/heads/main/AI-Girls-Index.zip) 解压后双击 `AI-Girls-Index.html`，无需联网或安装软件即可浏览全部 226 张缩略图与出处。
+- **单文件离线使用**：下载 [AI-Girls-Index.zip](https://github.com/Oberitx/awesome-ai-girls-turnarounds/raw/refs/heads/main/AI-Girls-Index.zip) 解压后双击 `AI-Girls-Index.html`，无需联网或安装软件即可浏览全部 248 张缩略图与出处。
 
 ---
 
 ## 鸣谢与说明
 
-感谢**上善无形、ZipZipPipe、甶丶、遇见橘子、MK-21 与咩咩 (Muse)、阿亮今年必发财、SelinLee、lmy414、YunYueSama、xiaoweigen** 及参与创作的每一位作者，也感谢蓝色大肥鱼、梗鲸与各社区素材库保留了完整出处。完整署名链与上游许可详见 [NOTICE.md](NOTICE.md)。
+感谢**上善无形、ZipZipPipe、甶丶、遇见橘子、MK-21 与咩咩 (Muse)、阿亮今年必发财、11的小鲸、July、new-bie-bit、Sakirs落笙、YaoKing、SelinLee、lmy414、YunYueSama、xiaoweigen** 及参与创作的每一位作者，也感谢蓝色大肥鱼、梗鲸与各社区素材库保留了完整出处。完整署名链与上游许可详见 [NOTICE.md](NOTICE.md)。
 
 - 页面缩略图均为等比缩小并转码的低分辨率 JPEG，仅作角色查找与出处导航；已附许可说明的作品沿用对应上游许可（如 CC BY-NC-SA 4.0），其余作品的权利与使用条件以原帖为准。
 - 欢迎通过 [Issues](https://github.com/Oberitx/awesome-ai-girls-turnarounds/issues) 提交遗漏原帖、版本补充、署名订正或撤除请求——附上编号、来源与说明即可，无需上传原图。
@@ -150,7 +156,7 @@
 # 重新生成 GALLERY.md、SOURCES.md 与 dist/AI-Girls-Index.html
 node build.mjs
 
-# 校验 catalog.js、226 张缩略图与 Markdown 视图的一致性
+# 校验 catalog.js、248 张缩略图与 Markdown 视图的一致性
 node build.mjs --check
 ```
 
