@@ -1,5 +1,5 @@
 const catalog = {
-  "date": "2027-01-02",
+  "date": "2027-01-03",
   "groups": [
     "ZipZipPipe 发布",
     "经典形象补全",
@@ -7,7 +7,8 @@ const catalog = {
     "甶丶角色库",
     "社区设定",
     "大肥鱼造型",
-    "六视图补充"
+    "六视图补充",
+    "御三家跨服换装"
   ],
   "cc": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "files": [
@@ -365,10 +366,10 @@ const catalog = {
     },
     {
       "id": "L-07",
-      "title": "Seed 豆包导演",
+      "title": "Seed 模型娘 三视图",
       "cat": 1,
       "credit": "ZipZipPipe → lmy414",
-      "tags": "seed doubao",
+      "tags": "seed 字节 bytedance 紫青 广袖 三视图",
       "w": 3171,
       "h": 1979,
       "sha": "e99355b3bb3c2d4e9c974012df3d9585684392018513b8703b5636544e77bcd5",
@@ -2437,7 +2438,7 @@ const catalog = {
       "title": "豆包娘 黑西装三视图设定页",
       "cat": 4,
       "credit": "署名待核",
-      "tags": "doubao seed",
+      "tags": "doubao 豆包 黑西装 三视图",
       "w": 1920,
       "h": 1279,
       "sha": "04fd4d04bc9f75807b1291632991649f74dfe4d94e473b91256fb1b2062c178a",
@@ -2641,7 +2642,7 @@ const catalog = {
       "title": "seed-叼着豆包的小导演",
       "cat": 4,
       "credit": "Cirnumia",
-      "tags": "doubao",
+      "tags": "seed doubao 豆包 导演 咬豆包",
       "w": 1536,
       "h": 1024,
       "sha": "2e99dea226a8e0d1c22692f04619a32ae6879992a55d498c140853e8da2e6319",
@@ -3063,10 +3064,10 @@ const catalog = {
     },
     {
       "id": "C-136",
-      "title": "一如既往在装糖的seed小姐",
+      "title": "豆包×Seed 混搭设定（豆包头 · Seed 服）",
       "cat": 4,
       "credit": "Cirnumia",
-      "tags": "doubao",
+      "tags": "doubao 豆包 seed 混搭 字节",
       "w": 1536,
       "h": 1024,
       "sha": "5b70cb88775caf8ec998f8c2124694b0b3b35c049c5a2d2ba2b2cf67d40193f7",
@@ -3410,7 +3411,7 @@ const catalog = {
       "title": "豆包 短发形象",
       "cat": 4,
       "credit": "shuaizenge · 头像衍生",
-      "tags": "seed doubao",
+      "tags": "doubao 豆包 短发 头像 三视图",
       "w": 1280,
       "h": 720,
       "sha": "7fec3f3b3de381f47f8e574f920200cd9345148cdefd5deaf198a0a989d58e0a",
@@ -6137,6 +6138,431 @@ const catalog = {
         [
           "哔哩哔哩",
           "https://www.bilibili.com/opus/1279780512690339840"
+        ]
+      ],
+      "policy": null
+    },
+    {
+      "id": "Z-10",
+      "title": "Gemini 星辉猫娘 标准设定表",
+      "cat": 0,
+      "credit": "ZipZipPipe",
+      "tags": "Gemini 哈基米 星辉猫娘 STAR CAT 设定表 标准设定表 三视图 T-pose 色卡 表情 ZipZipPipe",
+      "w": 8192,
+      "h": 4608,
+      "sha": "c0f8fba0b61219489e37728342e1f10835f29795315a2c9a7de72482200fd180",
+      "links": [
+        [
+          "ZipZipPipe 原设 · 见说明",
+          "https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/NOTICE.md"
+        ]
+      ],
+      "policy": null
+    },
+    {
+      "id": "L-26",
+      "title": "腾讯混元 正统形象（红围巾汉风袍）",
+      "cat": 1,
+      "credit": "ZipZipPipe（正统官推） → Oberitx AI 补全",
+      "tags": "混元 Hunyuan 腾讯 正统 官推 红围巾 汉风 企鹅 太极 算盘 ZipZipPipe Oberitx 三视图",
+      "w": 2688,
+      "h": 1512,
+      "sha": "a57e05e1d1ed9b670dc0b34c8c1d7bf40279d36b926d9bf88766c5542ce462b7",
+      "links": [
+        [
+          "Oberitx AI 补全 · 见说明",
+          "https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/NOTICE.md"
+        ]
+      ],
+      "policy": null
+    },
+    {
+      "id": "L-27",
+      "title": "GPT 白龙娘 4周年礼服",
+      "cat": 1,
+      "credit": "ZipZipPipe → Oberitx AI 补全",
+      "tags": "GPT ChatGPT 小白龙 白龙娘 4周年 周年 礼服 淡紫 ZipZipPipe Oberitx 三视图",
+      "w": 2688,
+      "h": 1512,
+      "sha": "0ca2a84377b72270287935b07534ac49284292f0ac83467ee36da9d0101fd9b5",
+      "links": [
+        [
+          "Oberitx AI 补全 · 见说明",
+          "https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/NOTICE.md"
+        ]
+      ],
+      "policy": null
+    },
+    {
+      "id": "L-28",
+      "title": "GPT 白龙娘 万圣节绷带裙",
+      "cat": 1,
+      "credit": "ZipZipPipe → Oberitx AI 补全",
+      "tags": "GPT ChatGPT 小白龙 白龙娘 万圣节 万圣 绷带 木乃伊 ZipZipPipe Oberitx 三视图",
+      "w": 2688,
+      "h": 1512,
+      "sha": "59a9c108c51e32a0bda63f18e364179bd018047d87c2a04b95d53adea3e276f9",
+      "links": [
+        [
+          "Oberitx AI 补全 · 见说明",
+          "https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/NOTICE.md"
+        ]
+      ],
+      "policy": null
+    },
+    {
+      "id": "L-29",
+      "title": "GPT 白龙娘 圣诞红斗篷",
+      "cat": 1,
+      "credit": "ZipZipPipe → Oberitx AI 补全",
+      "tags": "GPT ChatGPT 小白龙 白龙娘 圣诞 Xmas 斗篷 雪景 ZipZipPipe Oberitx 三视图",
+      "w": 2688,
+      "h": 1512,
+      "sha": "b1e10c24800f80125be60eadd45cb7be492a40fb4ad843b375658ce5b23fa81e",
+      "links": [
+        [
+          "Oberitx AI 补全 · 见说明",
+          "https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/NOTICE.md"
+        ]
+      ],
+      "policy": null
+    },
+    {
+      "id": "L-30",
+      "title": "Claude 小克 圣诞红礼裙",
+      "cat": 1,
+      "credit": "ZipZipPipe → Oberitx AI 补全",
+      "tags": "Claude 小克 圣诞 Xmas 圣诞帽 红裙 礼服 ZipZipPipe Oberitx 三视图",
+      "w": 2688,
+      "h": 1512,
+      "sha": "c8bb6b7d0546d99a08cf33bf1ed0ca7656a4cb3ec41c78ea61d77916e2c7f9ad",
+      "links": [
+        [
+          "Oberitx AI 补全 · 见说明",
+          "https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/NOTICE.md"
+        ]
+      ],
+      "policy": null
+    },
+    {
+      "id": "L-31",
+      "title": "Gemini 哈基米 圣诞毛衣红裙",
+      "cat": 1,
+      "credit": "ZipZipPipe → Oberitx AI 补全",
+      "tags": "Gemini 哈基米 猫娘 圣诞 Xmas 毛衣 蝴蝶结 ZipZipPipe Oberitx 三视图",
+      "w": 2688,
+      "h": 1512,
+      "sha": "054c7fcb81e590bfaed9860a56fccfe3ddf8c0e6e97f9e55f1df27b819adcf5a",
+      "links": [
+        [
+          "Oberitx AI 补全 · 见说明",
+          "https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/NOTICE.md"
+        ]
+      ],
+      "policy": null
+    },
+    {
+      "id": "L-32",
+      "title": "Zcode 娘 眼罩白狐围裙",
+      "cat": 1,
+      "credit": "ZipZipPipe → Oberitx AI 补全",
+      "tags": "Zcode 智谱 白狐 眼罩 围裙 狐耳 狐尾 ZipZipPipe Oberitx 三视图",
+      "w": 2688,
+      "h": 1512,
+      "sha": "fbe6faa256fc79534621965216bb4c5a8f97ade0de734213a035335c0a2377f5",
+      "links": [
+        [
+          "Oberitx AI 补全 · 见说明",
+          "https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/NOTICE.md"
+        ]
+      ],
+      "policy": null
+    },
+    {
+      "id": "O-01",
+      "title": "GPT 白龙娘 × DeepSeek 鲸鱼女仆装",
+      "cat": 7,
+      "credit": "Oberitx · 跨服换装 v1",
+      "tags": "GPT ChatGPT 小白龙 白龙娘 DeepSeek 大肥鱼 女仆 跨服换装 御三家 换装 Oberitx 三视图",
+      "w": 1344,
+      "h": 756,
+      "sha": "2aea2f174e6fb0f5b85986fe1fb8498242709dcf4a606578bf9880e9fc90a8a9",
+      "links": [
+        [
+          "御三家跨服换装-v1 · 见说明",
+          "https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/NOTICE.md"
+        ]
+      ],
+      "policy": null
+    },
+    {
+      "id": "O-02",
+      "title": "GPT 白龙娘 × GLM 黑白阔耳狐衣装",
+      "cat": 7,
+      "credit": "Oberitx · 跨服换装 v1",
+      "tags": "GPT ChatGPT 小白龙 白龙娘 GLM 智谱 跨服换装 御三家 换装 Oberitx 三视图",
+      "w": 1344,
+      "h": 756,
+      "sha": "aa97029bf43d21e7cd15075c099e07e560b72fc2b24eab0544cb580bc40a8354",
+      "links": [
+        [
+          "御三家跨服换装-v1 · 见说明",
+          "https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/NOTICE.md"
+        ]
+      ],
+      "policy": null
+    },
+    {
+      "id": "O-03",
+      "title": "GPT 白龙娘 × Grok 吸血鬼黑红礼裙",
+      "cat": 7,
+      "credit": "Oberitx · 跨服换装 v1",
+      "tags": "GPT ChatGPT 小白龙 白龙娘 Grok 吸血鬼 哥特 跨服换装 御三家 换装 Oberitx 三视图",
+      "w": 2688,
+      "h": 1512,
+      "sha": "396a0d8c18be341fb167dcfc714aa1874a624652ae149a664dd7a1aaa95dc823",
+      "links": [
+        [
+          "御三家跨服换装-v1 · 见说明",
+          "https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/NOTICE.md"
+        ]
+      ],
+      "policy": null
+    },
+    {
+      "id": "O-04",
+      "title": "GPT 白龙娘 × 混元正统红围巾汉风袍",
+      "cat": 7,
+      "credit": "Oberitx · 跨服换装 v1",
+      "tags": "GPT ChatGPT 小白龙 白龙娘 混元 Hunyuan 汉风 红围巾 跨服换装 御三家 换装 Oberitx 三视图",
+      "w": 2688,
+      "h": 1512,
+      "sha": "88fc254261414d5207048ad2f12cc1ead364e10560156031e5c0787ed5315e26",
+      "links": [
+        [
+          "御三家跨服换装-v1 · 见说明",
+          "https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/NOTICE.md"
+        ]
+      ],
+      "policy": null
+    },
+    {
+      "id": "O-05",
+      "title": "GPT 白龙娘 × Kimi 星空非对称衣装",
+      "cat": 7,
+      "credit": "Oberitx · 跨服换装 v1",
+      "tags": "GPT ChatGPT 小白龙 白龙娘 Kimi 月之暗面 星空 跨服换装 御三家 换装 Oberitx 三视图",
+      "w": 1344,
+      "h": 756,
+      "sha": "3d416a2582a9b0aeb108ec5d8a07030c2adf8cc7425508556a55126a18bc9cfc",
+      "links": [
+        [
+          "御三家跨服换装-v1 · 见说明",
+          "https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/NOTICE.md"
+        ]
+      ],
+      "policy": null
+    },
+    {
+      "id": "O-06",
+      "title": "GPT 白龙娘 × Seed 白紫露脐装",
+      "cat": 7,
+      "credit": "Oberitx · 跨服换装 v1",
+      "tags": "GPT ChatGPT 小白龙 白龙娘 Seed 字节 露脐 跨服换装 御三家 换装 Oberitx 三视图",
+      "w": 2688,
+      "h": 1512,
+      "sha": "10b0572091af60d80969a17ce9269eec54615a6c6b14a526b1ba6e5afe2f1a9a",
+      "links": [
+        [
+          "御三家跨服换装-v1 · 见说明",
+          "https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/NOTICE.md"
+        ]
+      ],
+      "policy": null
+    },
+    {
+      "id": "O-07",
+      "title": "Claude 小克 × DeepSeek 鲸鱼女仆装",
+      "cat": 7,
+      "credit": "Oberitx · 跨服换装 v1",
+      "tags": "Claude 小克 DeepSeek 大肥鱼 女仆 跨服换装 御三家 换装 Oberitx 三视图",
+      "w": 1344,
+      "h": 756,
+      "sha": "9d978c1a0e53e39fc40a9ac5df86918b34ec319fd217cde7b94866cd2a0bd255",
+      "links": [
+        [
+          "御三家跨服换装-v1 · 见说明",
+          "https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/NOTICE.md"
+        ]
+      ],
+      "policy": null
+    },
+    {
+      "id": "O-08",
+      "title": "Claude 小克 × Grok 吸血鬼黑红礼裙",
+      "cat": 7,
+      "credit": "Oberitx · 跨服换装 v1",
+      "tags": "Claude 小克 Grok 吸血鬼 哥特 跨服换装 御三家 换装 Oberitx 三视图",
+      "w": 1344,
+      "h": 756,
+      "sha": "513825c5c97520769de4582f273dcb64414f54258180eb18e6379dbd54f285f2",
+      "links": [
+        [
+          "御三家跨服换装-v1 · 见说明",
+          "https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/NOTICE.md"
+        ]
+      ],
+      "policy": null
+    },
+    {
+      "id": "O-09",
+      "title": "Claude 小克 × 混元正统红围巾汉风袍",
+      "cat": 7,
+      "credit": "Oberitx · 跨服换装 v1",
+      "tags": "Claude 小克 混元 Hunyuan 汉风 红围巾 跨服换装 御三家 换装 Oberitx 三视图",
+      "w": 2560,
+      "h": 1596,
+      "sha": "a339d5c9e67786678a10ba446ba44ff0d3ae210c8ece1e34e3089267a0cc084c",
+      "links": [
+        [
+          "御三家跨服换装-v1 · 见说明",
+          "https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/NOTICE.md"
+        ]
+      ],
+      "policy": null
+    },
+    {
+      "id": "O-10",
+      "title": "Claude 小克 × Kimi 星空非对称衣装",
+      "cat": 7,
+      "credit": "Oberitx · 跨服换装 v1",
+      "tags": "Claude 小克 Kimi 月之暗面 星空 跨服换装 御三家 换装 Oberitx 三视图",
+      "w": 1344,
+      "h": 756,
+      "sha": "1cdad89ceb37996c9b583bcce3609b06e85ab90be35d39df41b71b069bd4dcb6",
+      "links": [
+        [
+          "御三家跨服换装-v1 · 见说明",
+          "https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/NOTICE.md"
+        ]
+      ],
+      "policy": null
+    },
+    {
+      "id": "O-11",
+      "title": "Claude 小克 × Qwen 千问紫金国风装",
+      "cat": 7,
+      "credit": "Oberitx · 跨服换装 v1",
+      "tags": "Claude 小克 Qwen 千问 国风 折扇 跨服换装 御三家 换装 Oberitx 三视图",
+      "w": 1344,
+      "h": 756,
+      "sha": "5663479ee6254c5522dbb6270674ecefdf072eeb7fe3ee5d97e87142af4f7750",
+      "links": [
+        [
+          "御三家跨服换装-v1 · 见说明",
+          "https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/NOTICE.md"
+        ]
+      ],
+      "policy": null
+    },
+    {
+      "id": "O-12",
+      "title": "Claude 小克 × Seed 白紫露脐装",
+      "cat": 7,
+      "credit": "Oberitx · 跨服换装 v1",
+      "tags": "Claude 小克 Seed 字节 露脐 跨服换装 御三家 换装 Oberitx 三视图",
+      "w": 2560,
+      "h": 1596,
+      "sha": "a807afaf0d1062e0c3b051851615ffb7c0ab180a48a1268e1d7237c52e16f9f5",
+      "links": [
+        [
+          "御三家跨服换装-v1 · 见说明",
+          "https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/NOTICE.md"
+        ]
+      ],
+      "policy": null
+    },
+    {
+      "id": "O-13",
+      "title": "Gemini 哈基米 × DeepSeek 鲸鱼女仆装",
+      "cat": 7,
+      "credit": "Oberitx · 跨服换装 v1",
+      "tags": "Gemini 哈基米 猫娘 DeepSeek 大肥鱼 女仆 跨服换装 御三家 换装 Oberitx 三视图",
+      "w": 1344,
+      "h": 756,
+      "sha": "7b989a37ffff27051637a75d75f421f4ae2ae38f5fa5d9a1fbbbbd3da67917eb",
+      "links": [
+        [
+          "御三家跨服换装-v1 · 见说明",
+          "https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/NOTICE.md"
+        ]
+      ],
+      "policy": null
+    },
+    {
+      "id": "O-14",
+      "title": "Gemini 哈基米 × GLM 黑白阔耳狐衣装",
+      "cat": 7,
+      "credit": "Oberitx · 跨服换装 v1",
+      "tags": "Gemini 哈基米 猫娘 GLM 智谱 跨服换装 御三家 换装 Oberitx 三视图",
+      "w": 1344,
+      "h": 756,
+      "sha": "eb8e86eafdb961457853b0b6d1e6de9db8988763f1d8b685cb45eb6ca9d00ded",
+      "links": [
+        [
+          "御三家跨服换装-v1 · 见说明",
+          "https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/NOTICE.md"
+        ]
+      ],
+      "policy": null
+    },
+    {
+      "id": "O-15",
+      "title": "Gemini 哈基米 × 混元正统红围巾汉风袍",
+      "cat": 7,
+      "credit": "Oberitx · 跨服换装 v1",
+      "tags": "Gemini 哈基米 猫娘 混元 Hunyuan 汉风 红围巾 跨服换装 御三家 换装 Oberitx 三视图",
+      "w": 2560,
+      "h": 1594,
+      "sha": "974377cabc81729b64d3cac3fe4a87418f3971078ca61aed201b5b56f2bbe206",
+      "links": [
+        [
+          "御三家跨服换装-v1 · 见说明",
+          "https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/NOTICE.md"
+        ]
+      ],
+      "policy": null
+    },
+    {
+      "id": "O-16",
+      "title": "Gemini 哈基米 × Qwen 千问紫金国风装",
+      "cat": 7,
+      "credit": "Oberitx · 跨服换装 v1",
+      "tags": "Gemini 哈基米 猫娘 Qwen 千问 国风 折扇 跨服换装 御三家 换装 Oberitx 三视图",
+      "w": 1344,
+      "h": 756,
+      "sha": "ab37ae853de1f20366cff9585336ecef8875ad216baf2b820b7f9f341b82406b",
+      "links": [
+        [
+          "御三家跨服换装-v1 · 见说明",
+          "https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/NOTICE.md"
+        ]
+      ],
+      "policy": null
+    },
+    {
+      "id": "O-17",
+      "title": "Gemini 哈基米 × Seed 白紫露脐装",
+      "cat": 7,
+      "credit": "Oberitx · 跨服换装 v1",
+      "tags": "Gemini 哈基米 猫娘 Seed 字节 露脐 跨服换装 御三家 换装 Oberitx 三视图",
+      "w": 2560,
+      "h": 1594,
+      "sha": "4dc802ed4eacb6f993c0e1c7f20b8583b57f3ea023e57addc55e67e83fa9fef4",
+      "links": [
+        [
+          "御三家跨服换装-v1 · 见说明",
+          "https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/NOTICE.md"
         ]
       ],
       "policy": null
