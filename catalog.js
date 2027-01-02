@@ -6038,6 +6038,108 @@ const catalog = {
         ]
       ],
       "policy": null
+    },
+    {
+      "id": "C-268",
+      "title": "成年大肥鱼 · 藏青复古高腰泳装",
+      "cat": 4,
+      "credit": "上善无形 → ZipZipPipe → 阿亮今年必发财",
+      "tags": "DeepSeek 大肥鱼 成年 御姐 泳装 复古 高腰 衣柜 阿亮今年必发财 三视图",
+      "w": 1536,
+      "h": 1024,
+      "sha": "fd3cec4be5a207e8dad9a2e1f0dae16ddc3866b8b316965ef58e96c6708b8cc8",
+      "links": [
+        [
+          "哔哩哔哩",
+          "https://www.bilibili.com/opus/1273159681049624600"
+        ]
+      ],
+      "policy": null
+    },
+    {
+      "id": "C-269",
+      "title": "成年大肥鱼 · 蕾丝罩衫度假泳装",
+      "cat": 4,
+      "credit": "上善无形 → ZipZipPipe → 阿亮今年必发财",
+      "tags": "DeepSeek 大肥鱼 成年 御姐 泳装 度假 草帽 蕾丝罩衫 衣柜 阿亮今年必发财 三视图",
+      "w": 1536,
+      "h": 1024,
+      "sha": "93bd25a099398b05cf786f6a97442fb579f12f071ace2d72ce433d23c124ef60",
+      "links": [
+        [
+          "哔哩哔哩",
+          "https://www.bilibili.com/opus/1273159681049624600"
+        ]
+      ],
+      "policy": null
+    },
+    {
+      "id": "C-270",
+      "title": "成年大肥鱼 · 深海贵妇连体泳装（设定表）",
+      "cat": 4,
+      "credit": "上善无形 → ZipZipPipe → 阿亮今年必发财",
+      "tags": "DeepSeek 大肥鱼 成年 御姐 泳装 连体 设定表 衣柜 阿亮今年必发财 三视图",
+      "w": 1672,
+      "h": 941,
+      "sha": "ce2d46fba719cd3f105a455539efe070fc85a69f63c4977b73941fd96819040c",
+      "links": [
+        [
+          "哔哩哔哩",
+          "https://www.bilibili.com/opus/1273159681049624600"
+        ]
+      ],
+      "policy": null
+    },
+    {
+      "id": "C-271",
+      "title": "成年大肥鱼 · 藏蓝金边连体泳装",
+      "cat": 4,
+      "credit": "上善无形 → ZipZipPipe → 阿亮今年必发财",
+      "tags": "DeepSeek 大肥鱼 成年 御姐 泳装 连体 金边 衣柜 阿亮今年必发财 三视图",
+      "w": 1536,
+      "h": 1024,
+      "sha": "a609c0446f7c279831998abfe010cd18a56830a38fc4dcc5d8811e847cf93715",
+      "links": [
+        [
+          "哔哩哔哩",
+          "https://www.bilibili.com/opus/1273159681049624600"
+        ]
+      ],
+      "policy": null
+    },
+    {
+      "id": "C-272",
+      "title": "成年大肥鱼 · 湖蓝挂脖纱裙泳装",
+      "cat": 4,
+      "credit": "上善无形 → ZipZipPipe → 阿亮今年必发财",
+      "tags": "DeepSeek 大肥鱼 成年 御姐 泳装 挂脖 纱裙 衣柜 阿亮今年必发财 三视图",
+      "w": 1536,
+      "h": 1024,
+      "sha": "94fc4e818f80398188924c1e8da6462ddb89a43206fa17897a1d072221bee851",
+      "links": [
+        [
+          "哔哩哔哩",
+          "https://www.bilibili.com/opus/1273159681049624600"
+        ]
+      ],
+      "policy": null
+    },
+    {
+      "id": "C-273",
+      "title": "Kimi 日常服 · 草帽泳圈海边泳装",
+      "cat": 4,
+      "credit": "ZipZipPipe → 阿亮今年必发财",
+      "tags": "Kimi 月之暗面 泳装 草帽 泳圈 海边 夏装 衣柜 阿亮今年必发财 三视图",
+      "w": 2057,
+      "h": 1157,
+      "sha": "90cd297136c4e743a2bf3cb0bab979f6e0810983baf8d5853ce3eb191ea0ef3f",
+      "links": [
+        [
+          "哔哩哔哩",
+          "https://www.bilibili.com/opus/1279780512690339840"
+        ]
+      ],
+      "policy": null
     }
   ]
 };
