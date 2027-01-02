@@ -4,7 +4,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.png">
     <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.png">
-    <img alt="AI 娘三视图 · 344 份角色设定看图索引与出处导航" src="assets/hero-light.png" width="100%">
+    <img alt="AI 娘三视图 · 350 份角色设定看图索引与出处导航" src="assets/hero-light.png" width="100%">
   </picture>
 </a>
 
@@ -22,7 +22,7 @@
 
 ## 在线看图站预览
 
-想找小白龙的背面、哈基米的猫尾，或大肥鱼换个发型后的样子？打开在线索引即可**按角色昵称、造型与画布分辨率秒找全部 344 份设定**，桌面与移动端自适应，支持深浅双主题与键盘翻页。
+想找小白龙的背面、哈基米的猫尾，或大肥鱼换个发型后的样子？打开在线索引即可**按角色昵称、造型与画布分辨率秒找全部 350 份设定**，桌面与移动端自适应，支持深浅双主题与键盘翻页。
 
 <div align="center">
   <a href="https://oberitx.github.io/awesome-ai-girls-turnarounds/">
@@ -116,9 +116,9 @@
 
 ---
 
-## 收录范围 · 344 份设定
+## 收录范围 · 350 份设定
 
-更新于 2027 年 1 月 2 日，收录 **344 个不重复文件**（340 张三视图与综合设定图 + 4 张六视图），**全部附 560px 低分辨率缩略图预览**以便直接看图查找；高清原图请点击对应出处前往原帖查看。
+更新于 2027 年 1 月 2 日，收录 **350 个不重复文件**（346 张三视图与综合设定图 + 4 张六视图），**全部附 560px 低分辨率缩略图预览**以便直接看图查找；高清原图请点击对应出处前往原帖查看。
 
 | 系列 | 数量 | 主要内容 | 在线浏览 |
 | :--- | :---: | :--- | :---: |
@@ -126,7 +126,7 @@
 | **02 · 经典形象补全** | 25 | 经典立绘的正／侧／背面三视图补全与配件拆解 | [查看 25 张 ↗](https://oberitx.github.io/awesome-ai-girls-turnarounds/#group=1) |
 | **03 · Q 版与桌宠** | 17 | Q 版二头身三视图、桌宠参考与多角色萌化设定 | [查看 17 张 ↗](https://oberitx.github.io/awesome-ai-girls-turnarounds/#group=2) |
 | **04 · 甶丶角色库** | 71 | `@甶丶` 系列完整 AI 娘角色三视图（含灵光、商汤日日新、MAGI、魔搭、星辰、讯飞星火双线） | [查看 71 张 ↗](https://oberitx.github.io/awesome-ai-girls-turnarounds/#group=3) |
-| **05 · 社区设定** | 195 | 双曜 Gemini、Muse 咩咩、404 公寓、混元娘、大肥鱼／千问／Kimi 衣柜换装及各社区衍生版本 | [查看 195 张 ↗](https://oberitx.github.io/awesome-ai-girls-turnarounds/#group=4) |
+| **05 · 社区设定** | 201 | 双曜 Gemini、Muse 咩咩、404 公寓、混元娘、大肥鱼／千问／Kimi 衣柜换装及各社区衍生版本 | [查看 201 张 ↗](https://oberitx.github.io/awesome-ai-girls-turnarounds/#group=4) |
 | **06 · 大肥鱼造型** | 23 | DeepSeek 鲸鱼娘 23 款不同发型三视图大赏 | [查看 23 张 ↗](https://oberitx.github.io/awesome-ai-girls-turnarounds/#group=5) |
 | **07 · 六视图补充** | 4 | 含多角度细节与古风编发的六视图设定板 | [查看 4 张 ↗](https://oberitx.github.io/awesome-ai-girls-turnarounds/#group=6) |
 
@@ -137,7 +137,7 @@
 - **组合词精确找图**：支持空格多词检索，例如搜 `哈基米 异瞳` 可直接定位粉金异瞳 `C-102`，搜 `小白龙` 可横向比较白龙娘不同版本。
 - **键盘流快速浏览**：按 `/` 聚焦搜索框，点击卡片放大看详情，用 `←` / `→` 或触屏左右滑动翻页，按 `Esc` 退出。
 - **本机挂载高清原图（零上传）**：点右上角「收录说明」选择自己电脑上保存的原图，浏览器只在本机比对 SHA-256 指纹，匹配后即可在本页直接升级为高清原图预览；文件改名不影响匹配，图片不会上传，刷新即清除。
-- **单文件离线使用**：下载 [AI-Girls-Index.zip](https://github.com/Oberitx/awesome-ai-girls-turnarounds/raw/refs/heads/main/AI-Girls-Index.zip) 解压后双击 `AI-Girls-Index.html`，无需联网或安装软件即可浏览全部 344 张缩略图与出处。
+- **单文件离线使用**：下载 [AI-Girls-Index.zip](https://github.com/Oberitx/awesome-ai-girls-turnarounds/raw/refs/heads/main/AI-Girls-Index.zip) 解压后双击 `AI-Girls-Index.html`，无需联网或安装软件即可浏览全部 350 张缩略图与出处。
 
 ---
 
@@ -160,7 +160,7 @@
 # 重新生成 GALLERY.md、SOURCES.md 与 dist/AI-Girls-Index.html
 node build.mjs
 
-# 校验 catalog.js、344 张缩略图与 Markdown 视图的一致性
+# 校验 catalog.js、350 张缩略图与 Markdown 视图的一致性
 node build.mjs --check
 ```
 

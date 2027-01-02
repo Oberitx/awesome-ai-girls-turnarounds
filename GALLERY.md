@@ -1,6 +1,6 @@
 # 看图索引
 
-全部 344 条资料均附低分辨率缩略图预览。按表格查阅出处见[出处导航](SOURCES.md)。
+全部 350 条资料均附低分辨率缩略图预览。按表格查阅出处见[出处导航](SOURCES.md)。
 
 缩略图均为等比缩小、合成白底并转码的低分辨率 JPEG，仅作角色查找与出处导航；原尺寸图片请点击对应出处查看。已附许可说明的作品沿用对应上游许可（如 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)），其余作品权利与使用条件以原帖为准。详见[署名与说明](NOTICE.md)。
 
@@ -148,7 +148,7 @@
 | <img src="docs/previews/F-70.jpg" width="320" alt="F-70"> | **F-70 · 讯飞星火 iFlytek Spark 玄幻**<br>3000 × 1950<br>@甶丶<br>[fuzhu-ai-chan/ai-chan-designs](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/dcf81bf8fd6f34b441cc799933e68f47aefdf813/%E8%A7%92%E8%89%B2/xinghuo/02_%E4%B8%89%E8%A7%86%E5%9B%BE/xinghuo%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E7%8E%84%E5%B9%BB.png) · [许可说明](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/main/版权与授权.md) |
 | <img src="docs/previews/F-71.jpg" width="320" alt="F-71"> | **F-71 · 讯飞星火 iFlytek Spark 科幻**<br>3000 × 1950<br>@甶丶<br>[fuzhu-ai-chan/ai-chan-designs](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/dcf81bf8fd6f34b441cc799933e68f47aefdf813/%E8%A7%92%E8%89%B2/xinghuo/02_%E4%B8%89%E8%A7%86%E5%9B%BE/xinghuo%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E7%A7%91%E5%B9%BB.png) · [许可说明](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/main/版权与授权.md) |
 
-## 社区设定 · 195
+## 社区设定 · 201
 
 | 预览 | 作品与出处 |
 |---|---|
@@ -347,6 +347,12 @@
 | <img src="docs/previews/C-265.jpg" width="320" alt="C-265"> | **C-265 · Kimi 日常服 · 花环软帽碎花围裙裙**<br>2138 × 735<br>ZipZipPipe → 阿亮今年必发财<br>[哔哩哔哩](https://www.bilibili.com/opus/1279780512690339840) · 见出处 |
 | <img src="docs/previews/C-266.jpg" width="320" alt="C-266"> | **C-266 · Kimi 日常服 · 小绵羊发箍绒球睡裙**<br>1672 × 941<br>ZipZipPipe → 阿亮今年必发财<br>[哔哩哔哩](https://www.bilibili.com/opus/1279780512690339840) · 见出处 |
 | <img src="docs/previews/C-267.jpg" width="320" alt="C-267"> | **C-267 · Kimi 日常服 · 猫耳棒球帽电竞街头风**<br>1934 × 1088<br>ZipZipPipe → 阿亮今年必发财<br>[哔哩哔哩](https://www.bilibili.com/opus/1279780512690339840) · 见出处 |
+| <img src="docs/previews/C-268.jpg" width="320" alt="C-268"> | **C-268 · 成年大肥鱼 · 藏青复古高腰泳装**<br>1536 × 1024<br>上善无形 → ZipZipPipe → 阿亮今年必发财<br>[哔哩哔哩](https://www.bilibili.com/opus/1273159681049624600) · 见出处 |
+| <img src="docs/previews/C-269.jpg" width="320" alt="C-269"> | **C-269 · 成年大肥鱼 · 蕾丝罩衫度假泳装**<br>1536 × 1024<br>上善无形 → ZipZipPipe → 阿亮今年必发财<br>[哔哩哔哩](https://www.bilibili.com/opus/1273159681049624600) · 见出处 |
+| <img src="docs/previews/C-270.jpg" width="320" alt="C-270"> | **C-270 · 成年大肥鱼 · 深海贵妇连体泳装（设定表）**<br>1672 × 941<br>上善无形 → ZipZipPipe → 阿亮今年必发财<br>[哔哩哔哩](https://www.bilibili.com/opus/1273159681049624600) · 见出处 |
+| <img src="docs/previews/C-271.jpg" width="320" alt="C-271"> | **C-271 · 成年大肥鱼 · 藏蓝金边连体泳装**<br>1536 × 1024<br>上善无形 → ZipZipPipe → 阿亮今年必发财<br>[哔哩哔哩](https://www.bilibili.com/opus/1273159681049624600) · 见出处 |
+| <img src="docs/previews/C-272.jpg" width="320" alt="C-272"> | **C-272 · 成年大肥鱼 · 湖蓝挂脖纱裙泳装**<br>1536 × 1024<br>上善无形 → ZipZipPipe → 阿亮今年必发财<br>[哔哩哔哩](https://www.bilibili.com/opus/1273159681049624600) · 见出处 |
+| <img src="docs/previews/C-273.jpg" width="320" alt="C-273"> | **C-273 · Kimi 日常服 · 草帽泳圈海边泳装**<br>2057 × 1157<br>ZipZipPipe → 阿亮今年必发财<br>[哔哩哔哩](https://www.bilibili.com/opus/1279780512690339840) · 见出处 |
 
 ## 大肥鱼造型 · 23
 
