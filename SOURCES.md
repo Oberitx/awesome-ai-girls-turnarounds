@@ -19,7 +19,7 @@
 | Z-07 | GLM 智谱阔耳狐 | 2560 × 1440 | ZipZipPipe | [哔哩哔哩](https://www.bilibili.com/opus/1238267551429951496) | 见出处 |
 | Z-08 | Kimi 非对称衣装 | 2560 × 1440 | ZipZipPipe | [哔哩哔哩](https://www.bilibili.com/opus/1238267551429951496) | 见出处 |
 | Z-09 | Qwen 千问新配色 | 3344 × 1882 | ZipZipPipe | [哔哩哔哩](https://www.bilibili.com/opus/1238267551429951496) | 见出处 |
-| Z-10 | Gemini 星辉猫娘 标准设定表 | 8192 × 4608 | ZipZipPipe | [ZipZipPipe 原设 · 见说明](https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/NOTICE.md) | 见出处 |
+| Z-10 | Gemini 星辉猫娘 标准设定表 | 8192 × 4608 | ZipZipPipe | [哔哩哔哩](https://www.bilibili.com/opus/1287615381349859344) | 见出处 |
 
 ## 经典形象补全 · 32
 
@@ -50,13 +50,13 @@
 | L-23 | Muse 雪鸮 | 4968 × 2860 | lmy414 · 社区补全 | [lmy414/ai-chan-sheets](https://github.com/lmy414/ai-chan-sheets/blob/147c4a8fe6d22e6ba124067d27d3c16e3d5742f0/%E8%AE%BE%E5%AE%9A%E5%9B%BE/19_Muse%E5%A8%98_Meta_AI/%E5%8E%9F%E5%9B%BE%E5%88%87%E7%89%87/%E6%A8%AA%E7%89%88%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_01_%E4%B8%89%E8%A7%86%E5%9B%BE_%E5%8E%9F%E5%9B%BE.png) | 见出处 |
 | L-24 | Muse 雪鸮居家 | 4808 × 2786 | lmy414 · 社区补全 | [lmy414/ai-chan-sheets](https://github.com/lmy414/ai-chan-sheets/blob/147c4a8fe6d22e6ba124067d27d3c16e3d5742f0/%E8%AE%BE%E5%AE%9A%E5%9B%BE/19_Muse%E5%A8%98_Meta_AI/%E9%9B%AA%E9%B8%AE%E5%B1%85%E5%AE%B6%E5%BD%A2%E6%80%81/%E5%8E%9F%E5%9B%BE%E5%88%87%E7%89%87/%E6%A8%AA%E7%89%88%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_01_%E4%B8%89%E8%A7%86%E5%9B%BE_%E5%8E%9F%E5%9B%BE.png) | 见出处 |
 | L-25 | Llama 羊驼娘 | 4808 × 2786 | ZipZipPipe → lmy414 | [lmy414/ai-chan-sheets](https://github.com/lmy414/ai-chan-sheets/blob/147c4a8fe6d22e6ba124067d27d3c16e3d5742f0/%E8%AE%BE%E5%AE%9A%E5%9B%BE/20_Llama%E5%A8%98_%E7%BE%8A%E9%A9%BC%E5%A8%98/%E5%8E%9F%E5%9B%BE%E5%88%87%E7%89%87/%E6%A8%AA%E7%89%88%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_01_%E4%B8%89%E8%A7%86%E5%9B%BE_%E5%8E%9F%E5%9B%BE.png) | 见出处 |
-| L-26 | 腾讯混元 正统形象（红围巾汉风袍） | 2688 × 1512 | ZipZipPipe（正统官推） → Oberitx AI 补全 | [Oberitx AI 补全 · 见说明](https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/NOTICE.md) | 见出处 |
-| L-27 | GPT 白龙娘 4周年礼服 | 2688 × 1512 | ZipZipPipe → Oberitx AI 补全 | [Oberitx AI 补全 · 见说明](https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/NOTICE.md) | 见出处 |
-| L-28 | GPT 白龙娘 万圣节绷带裙 | 2688 × 1512 | ZipZipPipe → Oberitx AI 补全 | [Oberitx AI 补全 · 见说明](https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/NOTICE.md) | 见出处 |
-| L-29 | GPT 白龙娘 圣诞红斗篷 | 2688 × 1512 | ZipZipPipe → Oberitx AI 补全 | [Oberitx AI 补全 · 见说明](https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/NOTICE.md) | 见出处 |
-| L-30 | Claude 小克 圣诞红礼裙 | 2688 × 1512 | ZipZipPipe → Oberitx AI 补全 | [Oberitx AI 补全 · 见说明](https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/NOTICE.md) | 见出处 |
-| L-31 | Gemini 哈基米 圣诞毛衣红裙 | 2688 × 1512 | ZipZipPipe → Oberitx AI 补全 | [Oberitx AI 补全 · 见说明](https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/NOTICE.md) | 见出处 |
-| L-32 | Zcode 娘 眼罩白狐围裙 | 2688 × 1512 | ZipZipPipe → Oberitx AI 补全 | [Oberitx AI 补全 · 见说明](https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/NOTICE.md) | 见出处 |
+| L-26 | 腾讯混元 正统形象（红围巾汉风袍） | 2688 × 1512 | ZipZipPipe（正统官推） → Oberitx AI 补全 | [本仓原图（AI 补全）](https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/originals/L-26.jpeg) | 见出处 |
+| L-27 | GPT 白龙娘 4周年礼服 | 2688 × 1512 | ZipZipPipe → Oberitx AI 补全 | [本仓原图（AI 补全）](https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/originals/L-27.jpeg) | 见出处 |
+| L-28 | GPT 白龙娘 万圣节绷带裙 | 2688 × 1512 | ZipZipPipe → Oberitx AI 补全 | [本仓原图（AI 补全）](https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/originals/L-28.jpeg) | 见出处 |
+| L-29 | GPT 白龙娘 圣诞红斗篷 | 2688 × 1512 | ZipZipPipe → Oberitx AI 补全 | [本仓原图（AI 补全）](https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/originals/L-29.jpeg) | 见出处 |
+| L-30 | Claude 小克 圣诞红礼裙 | 2688 × 1512 | ZipZipPipe → Oberitx AI 补全 | [本仓原图（AI 补全）](https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/originals/L-30.jpeg) | 见出处 |
+| L-31 | Gemini 哈基米 圣诞毛衣红裙 | 2688 × 1512 | ZipZipPipe → Oberitx AI 补全 | [本仓原图（AI 补全）](https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/originals/L-31.jpeg) | 见出处 |
+| L-32 | Zcode 娘 眼罩白狐围裙 | 2688 × 1512 | ZipZipPipe → Oberitx AI 补全 | [本仓原图（AI 补全）](https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/originals/L-32.jpeg) | 见出处 |
 
 ## Q 版与桌宠 · 17
 
@@ -403,20 +403,20 @@
 
 | 编号 | 作品 | 画布 | 署名或收录方 | 来源 | 使用条件 |
 |---|---|---|---|---|---|
-| O-01 | GPT 白龙娘 × DeepSeek 鲸鱼女仆装 | 1344 × 756 | Oberitx · 跨服换装 v1 | [御三家跨服换装-v1 · 见说明](https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/NOTICE.md) | 见出处 |
-| O-02 | GPT 白龙娘 × GLM 黑白阔耳狐衣装 | 1344 × 756 | Oberitx · 跨服换装 v1 | [御三家跨服换装-v1 · 见说明](https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/NOTICE.md) | 见出处 |
-| O-03 | GPT 白龙娘 × Grok 吸血鬼黑红礼裙 | 2688 × 1512 | Oberitx · 跨服换装 v1 | [御三家跨服换装-v1 · 见说明](https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/NOTICE.md) | 见出处 |
-| O-04 | GPT 白龙娘 × 混元正统红围巾汉风袍 | 2688 × 1512 | Oberitx · 跨服换装 v1 | [御三家跨服换装-v1 · 见说明](https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/NOTICE.md) | 见出处 |
-| O-05 | GPT 白龙娘 × Kimi 星空非对称衣装 | 1344 × 756 | Oberitx · 跨服换装 v1 | [御三家跨服换装-v1 · 见说明](https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/NOTICE.md) | 见出处 |
-| O-06 | GPT 白龙娘 × Seed 白紫露脐装 | 2688 × 1512 | Oberitx · 跨服换装 v1 | [御三家跨服换装-v1 · 见说明](https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/NOTICE.md) | 见出处 |
-| O-07 | Claude 小克 × DeepSeek 鲸鱼女仆装 | 1344 × 756 | Oberitx · 跨服换装 v1 | [御三家跨服换装-v1 · 见说明](https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/NOTICE.md) | 见出处 |
-| O-08 | Claude 小克 × Grok 吸血鬼黑红礼裙 | 1344 × 756 | Oberitx · 跨服换装 v1 | [御三家跨服换装-v1 · 见说明](https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/NOTICE.md) | 见出处 |
-| O-09 | Claude 小克 × 混元正统红围巾汉风袍 | 2560 × 1596 | Oberitx · 跨服换装 v1 | [御三家跨服换装-v1 · 见说明](https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/NOTICE.md) | 见出处 |
-| O-10 | Claude 小克 × Kimi 星空非对称衣装 | 1344 × 756 | Oberitx · 跨服换装 v1 | [御三家跨服换装-v1 · 见说明](https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/NOTICE.md) | 见出处 |
-| O-11 | Claude 小克 × Qwen 千问紫金国风装 | 1344 × 756 | Oberitx · 跨服换装 v1 | [御三家跨服换装-v1 · 见说明](https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/NOTICE.md) | 见出处 |
-| O-12 | Claude 小克 × Seed 白紫露脐装 | 2560 × 1596 | Oberitx · 跨服换装 v1 | [御三家跨服换装-v1 · 见说明](https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/NOTICE.md) | 见出处 |
-| O-13 | Gemini 哈基米 × DeepSeek 鲸鱼女仆装 | 1344 × 756 | Oberitx · 跨服换装 v1 | [御三家跨服换装-v1 · 见说明](https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/NOTICE.md) | 见出处 |
-| O-14 | Gemini 哈基米 × GLM 黑白阔耳狐衣装 | 1344 × 756 | Oberitx · 跨服换装 v1 | [御三家跨服换装-v1 · 见说明](https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/NOTICE.md) | 见出处 |
-| O-15 | Gemini 哈基米 × 混元正统红围巾汉风袍 | 2560 × 1594 | Oberitx · 跨服换装 v1 | [御三家跨服换装-v1 · 见说明](https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/NOTICE.md) | 见出处 |
-| O-16 | Gemini 哈基米 × Qwen 千问紫金国风装 | 1344 × 756 | Oberitx · 跨服换装 v1 | [御三家跨服换装-v1 · 见说明](https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/NOTICE.md) | 见出处 |
-| O-17 | Gemini 哈基米 × Seed 白紫露脐装 | 2560 × 1594 | Oberitx · 跨服换装 v1 | [御三家跨服换装-v1 · 见说明](https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/NOTICE.md) | 见出处 |
+| O-01 | GPT 白龙娘 × DeepSeek 鲸鱼女仆装 | 1344 × 756 | Oberitx · 跨服换装 v1 | [本仓原图（跨服换装）](https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/originals/O-01.png) | 见出处 |
+| O-02 | GPT 白龙娘 × GLM 黑白阔耳狐衣装 | 1344 × 756 | Oberitx · 跨服换装 v1 | [本仓原图（跨服换装）](https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/originals/O-02.png) | 见出处 |
+| O-03 | GPT 白龙娘 × Grok 吸血鬼黑红礼裙 | 2688 × 1512 | Oberitx · 跨服换装 v1 | [本仓原图（跨服换装）](https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/originals/O-03.jpeg) | 见出处 |
+| O-04 | GPT 白龙娘 × 混元正统红围巾汉风袍 | 2688 × 1512 | Oberitx · 跨服换装 v1 | [本仓原图（跨服换装）](https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/originals/O-04.jpeg) | 见出处 |
+| O-05 | GPT 白龙娘 × Kimi 星空非对称衣装 | 1344 × 756 | Oberitx · 跨服换装 v1 | [本仓原图（跨服换装）](https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/originals/O-05.png) | 见出处 |
+| O-06 | GPT 白龙娘 × Seed 白紫露脐装 | 2688 × 1512 | Oberitx · 跨服换装 v1 | [本仓原图（跨服换装）](https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/originals/O-06.jpeg) | 见出处 |
+| O-07 | Claude 小克 × DeepSeek 鲸鱼女仆装 | 1344 × 756 | Oberitx · 跨服换装 v1 | [本仓原图（跨服换装）](https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/originals/O-07.png) | 见出处 |
+| O-08 | Claude 小克 × Grok 吸血鬼黑红礼裙 | 1344 × 756 | Oberitx · 跨服换装 v1 | [本仓原图（跨服换装）](https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/originals/O-08.png) | 见出处 |
+| O-09 | Claude 小克 × 混元正统红围巾汉风袍 | 2560 × 1596 | Oberitx · 跨服换装 v1 | [本仓原图（跨服换装）](https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/originals/O-09.jpeg) | 见出处 |
+| O-10 | Claude 小克 × Kimi 星空非对称衣装 | 1344 × 756 | Oberitx · 跨服换装 v1 | [本仓原图（跨服换装）](https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/originals/O-10.png) | 见出处 |
+| O-11 | Claude 小克 × Qwen 千问紫金国风装 | 1344 × 756 | Oberitx · 跨服换装 v1 | [本仓原图（跨服换装）](https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/originals/O-11.png) | 见出处 |
+| O-12 | Claude 小克 × Seed 白紫露脐装 | 2560 × 1596 | Oberitx · 跨服换装 v1 | [本仓原图（跨服换装）](https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/originals/O-12.jpeg) | 见出处 |
+| O-13 | Gemini 哈基米 × DeepSeek 鲸鱼女仆装 | 1344 × 756 | Oberitx · 跨服换装 v1 | [本仓原图（跨服换装）](https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/originals/O-13.png) | 见出处 |
+| O-14 | Gemini 哈基米 × GLM 黑白阔耳狐衣装 | 1344 × 756 | Oberitx · 跨服换装 v1 | [本仓原图（跨服换装）](https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/originals/O-14.png) | 见出处 |
+| O-15 | Gemini 哈基米 × 混元正统红围巾汉风袍 | 2560 × 1594 | Oberitx · 跨服换装 v1 | [本仓原图（跨服换装）](https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/originals/O-15.jpeg) | 见出处 |
+| O-16 | Gemini 哈基米 × Qwen 千问紫金国风装 | 1344 × 756 | Oberitx · 跨服换装 v1 | [本仓原图（跨服换装）](https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/originals/O-16.png) | 见出处 |
+| O-17 | Gemini 哈基米 × Seed 白紫露脐装 | 2560 × 1594 | Oberitx · 跨服换装 v1 | [本仓原图（跨服换装）](https://github.com/Oberitx/awesome-ai-girls-turnarounds/blob/main/originals/O-17.jpeg) | 见出处 |
