@@ -12,3 +12,5 @@ Thumbs.db
 !docs/previews/*.jpg
 !assets/*.png
 !assets/*.jpg
+!originals/*.png
+!originals/*.jpeg
